@@ -1,0 +1,28 @@
+#separator:tab
+#html:true
+#columns:Front	Back	Tags
+AMI vs unstable angina?	AMI = muscle cell death, not relieved by rest/nitro. Unstable angina = changed pattern, reversible, no cell death.	contrast cardiology-resuscitation
+PE vs anaphylaxis — lungs & skin?	PE = clear lungs + hypoxia. Anaphylaxis = wheezing + urticaria/angioedema.	contrast primary-assessment
+Abruptio placentae vs placenta previa?	Abruptio = painful, rigid uterus, hidden bleed. Previa = painless bright-red bleed.	contrast obstetrics-gynecology
+Ectopic vs miscarriage (1st trimester)?	Ectopic = one-sided pain + shock, little bleeding. Miscarriage = midline cramps + heavier bleed, stable.	contrast obstetrics-gynecology
+PEA vs asystole?	PEA = organized rhythm, no pulse. Asystole = no electrical activity (flatline).	contrast cardiology-resuscitation
+Cheyne-Stokes vs Kussmaul vs ataxic?	Cheyne-Stokes = crescendo-decrescendo + apnea. Kussmaul = deep/rapid/regular (DKA). Ataxic = irregular (brainstem).	contrast secondary-assessment
+Intrinsic vs extrinsic airway obstruction?	Intrinsic = airway's own tissue (tongue, swelling). Extrinsic = foreign body / external trauma.	contrast primary-assessment
+OPQRST vs SAMPLE?	OPQRST = current episode. SAMPLE = past/pertinent history.	contrast secondary-assessment
+Offline vs online medical direction?	Offline = standing protocols (medical director). Online = real-time physician contact.	contrast operations
+Spleen vs liver vs pancreas — region?	Spleen = LUQ. Liver/gallbladder = RUQ. Pancreas = epigastric (radiates to back).	contrast primary-assessment
+Beck's triad? (count + trap)	3: JVD, muffled heart sounds, hypotension. NOT tachycardia.	named-set primary-assessment
+Perfusion triangle? (count + trap)	3: heart (pump), vessels (container), blood (volume). NOT lungs/kidneys.	named-set secondary-assessment
+Pediatric Assessment Triangle? (count + trap)	3: appearance, work of breathing, circulation to skin. NOT AVPU/cap refill.	named-set obstetrics-gynecology
+Distributive shock causes?	Sepsis, anaphylaxis, neurogenic. NOT hemorrhage/AMI/PE.	named-set primary-assessment
+Good Samaritan conditions?	Good faith, within scope/training, no expected pay, not grossly negligent.	named-set operations
+Lower-airway structures?	Trachea, mainstem bronchi, bronchioles. Larynx = the divider.	named-set airway
+Early signs of hypoxia?	Anxiety/restlessness + tachycardia. (Cyanosis/AMS = late.)	named-set primary-assessment
+Adult compression depth?	2 in / 5 cm (range 2-2.4).	number cardiology-resuscitation
+tPA window (ischemic stroke)?	3 hours.	number cardiology-resuscitation
+BVM rate — apneic adult with pulse?	1 breath every 6 sec (10/min).	number airway
+Crush syndrome window?	Compression for 4+ hours.	number secondary-assessment
+No spinal injury + apneic — open airway how?	Head-tilt/chin-lift first (not jaw thrust).	priority primary-assessment
+Crush injury 4+ hr — before removing debris?	Get ALS on scene first.	priority secondary-assessment
+Imminent breech delivery — first action?	Call ALS/help first, then support; never pull.	priority obstetrics-gynecology
+Pulseless/apneic with a wearable defibrillator?	Compressions first (C-A-B); don't let the device delay you.	priority cardiology-resuscitation

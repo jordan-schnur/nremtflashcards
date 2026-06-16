@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NREMT Review</title>
+<style>
+  :root{
+    --bg:#0f1419; --panel:#171d26; --panel2:#1e2630; --line:#2a3340;
+    --ink:#e6edf3; --mut:#8b98a6; --acc:#4aa3ff; --good:#3fb950; --bad:#f06a5a;
+    --kg:#d2a8ff; --lp:#ffb86b; --mr:#79c0ff;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%}
+  body{font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    background:var(--bg);color:var(--ink);display:flex;height:100vh;overflow:hidden}
+  h1,h2,h3{margin:0 0 .4em}
+  button{font:inherit;cursor:pointer;border:1px solid var(--line);
+    background:var(--panel2);color:var(--ink);border-radius:7px;padding:6px 11px}
+  button:hover{border-color:var(--acc)}
+  button.active{background:var(--acc);border-color:var(--acc);color:#04121f;font-weight:600}
+  textarea,input{font:inherit;background:var(--panel);color:var(--ink);
+    border:1px solid var(--line);border-radius:7px;padding:7px;width:100%}
+  textarea{resize:vertical}
+  .mut{color:var(--mut)}
+  .pill{font-size:11px;padding:1px 7px;border-radius:20px;border:1px solid var(--line);
+    text-transform:uppercase;letter-spacing:.04em}
+
+  /* LEFT */
+  #left{width:320px;min-width:280px;border-right:1px solid var(--line);
+    display:flex;flex-direction:column;background:var(--panel)}
+  #left header{padding:12px 14px;border-bottom:1px solid var(--line)}
+  #filters{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+  #filters button{padding:3px 9px;font-size:12px}
+  #list{overflow:auto;flex:1}
+  .item{padding:10px 14px;border-bottom:1px solid var(--line);cursor:pointer}
+  .item:hover{background:var(--panel2)}
+  .item.sel{background:var(--panel2);box-shadow:inset 3px 0 0 var(--acc)}
+  .item .top{display:flex;gap:6px;align-items:center;margin-bottom:3px}
+  .item .stem{font-size:12.5px;color:var(--mut);
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .dot{width:8px;height:8px;border-radius:50%;flex:0 0 auto;background:var(--line)}
+  .dot.triaged{background:var(--good)}
+  .lbl-knowledge_gap{color:var(--kg);border-color:var(--kg)}
+  .lbl-logic_priority{color:var(--lp);border-color:var(--lp)}
+  .lbl-misread{color:var(--mr);border-color:var(--mr)}
+
+  /* CENTER */
+  #center{flex:1;overflow:auto;padding:22px 28px;min-width:380px}
+  .choice{padding:8px 11px;border:1px solid var(--line);border-radius:8px;margin:6px 0;
+    display:flex;gap:9px;align-items:flex-start}
+  .choice.correct{border-color:var(--good);background:rgba(63,185,80,.08)}
+  .choice.you-wrong{border-color:var(--bad);background:rgba(240,106,90,.08)}
+  .choice .mk{font-weight:700;flex:0 0 auto}
+  .choice.correct .mk{color:var(--good)} .choice.you-wrong .mk{color:var(--bad)}
+  .you-tag{font-size:11px;color:var(--mut);margin-left:auto;white-space:nowrap}
+  table.matrix{border-collapse:collapse;width:100%;margin:8px 0}
+  table.matrix td,table.matrix th{border:1px solid var(--line);padding:6px 9px;text-align:left;font-size:13px}
+  .ok{color:var(--good)} .no{color:var(--bad)}
+  .expl{background:var(--panel);border:1px solid var(--line);border-radius:9px;
+    padding:14px 16px;margin-top:16px;white-space:pre-wrap}
+  .ref{font-size:12px;color:var(--mut);margin-top:10px}
+
+  /* RIGHT */
+  #right{width:380px;min-width:340px;border-left:1px solid var(--line);
+    display:flex;flex-direction:column;background:var(--panel)}
+  #right .pane{padding:14px;border-bottom:1px solid var(--line)}
+  .lblbtns{display:flex;gap:7px}
+  .lblbtns button{flex:1;font-size:12.5px}
+  #artifact label{display:block;font-size:12px;color:var(--mut);margin:8px 0 3px}
+  #chat{flex:1;display:flex;flex-direction:column;min-height:0}
+  #msgs{flex:1;overflow:auto;padding:12px;display:flex;flex-direction:column;gap:10px}
+  .msg{padding:8px 11px;border-radius:9px;white-space:pre-wrap;font-size:13px}
+  .msg.user{background:var(--panel2);align-self:flex-end;max-width:88%}
+  .msg.assistant{background:#11202e;align-self:flex-start;max-width:95%}
+  #chatform{display:flex;gap:7px;padding:10px;border-top:1px solid var(--line)}
+  .row{display:flex;gap:7px;align-items:center}
+  .grow{flex:1}
+  .hint{font-size:11px;color:var(--mut)}
+  .empty{color:var(--mut);text-align:center;margin-top:80px}
+</style>
+</head>
+<body>
+
+<div id="left">
+  <header>
+    <div class="row"><strong class="grow">Missed Questions</strong>
+      <span id="progress" class="hint"></span></div>
+    <div id="filters"></div>
+  </header>
+  <div id="list"></div>
+  <div class="pane" style="border-top:1px solid var(--line)">
+    <button id="export" style="width:100%">Export study files →&nbsp;out/</button>
+    <div id="exportmsg" class="hint" style="margin-top:6px"></div>
+  </div>
+</div>
+
+<div id="center"><div class="empty">Select a question on the left.</div></div>
+
+<div id="right">
+  <div class="pane">
+    <div class="row" style="margin-bottom:8px">
+      <strong class="grow">Triage</strong>
+      <span id="status" class="hint"></span>
+    </div>
+    <div class="lblbtns">
+      <button data-label="knowledge_gap" class="lbl">Knowledge gap</button>
+      <button data-label="misread" class="lbl">Misread</button>
+      <button data-label="logic_priority" class="lbl">Logic / priority</button>
+    </div>
+    <div class="hint" style="margin-top:6px">
+      Knowledge gap → flashcard · Misread → pattern · Logic → decision rule
+    </div>
+    <div id="artifact"></div>
+    <label class="hint" style="display:block;margin-top:10px">Tags (comma-separated)</label>
+    <input id="tags" placeholder="airway, cardiac, priority">
+    <label class="hint" style="display:block;margin-top:8px">Notes</label>
+    <textarea id="notes" rows="2"></textarea>
+    <button id="save" style="width:100%;margin-top:10px" class="active">Save triage</button>
+  </div>
+  <div id="chat">
+    <div class="pane" style="border-bottom:none;padding-bottom:6px">
+      <strong>Discuss with Claude</strong>
+      <div class="hint">Talk it through — Claude won't pick the label for you.</div>
+    </div>
+    <div id="msgs"></div>
+    <form id="chatform">
+      <textarea id="chatin" class="grow" rows="2" placeholder="Why is the answer…?"></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </div>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+let questions = [];      // summaries
+let current = null;      // full record
+let filter = "all";
+let pendingLabel = null;
+let pendingArtifact = null;
+let chatHistory = [];
+
+const LABELS = {knowledge_gap:"Knowledge gap", misread:"Misread", logic_priority:"Logic / priority"};
+
+async function api(path, opts){ const r = await fetch(path, opts); return r.json(); }
+
+async function init(){
+  const st = await api("/api/status");
+  $("#status").textContent = st.chat_available ? "" : "chat off";
+  questions = await api("/api/questions");
+  renderFilters(); renderList();
+}
+
+function renderFilters(){
+  const opts = [["all","All"],["untriaged","Untriaged"],["triaged","Done"],
+    ["knowledge_gap","Gap"],["misread","Misread"],["logic_priority","Logic"]];
+  $("#filters").innerHTML = "";
+  for(const [k,label] of opts){
+    const b = document.createElement("button");
+    b.textContent = label; b.className = filter===k?"active":"";
+    b.onclick = ()=>{ filter=k; renderFilters(); renderList(); };
+    $("#filters").appendChild(b);
+  }
+}
+
+function visible(){
+  return questions.filter(q=>{
+    if(filter==="all") return true;
+    if(filter==="untriaged") return q.status!=="triaged";
+    if(filter==="triaged") return q.status==="triaged";
+    return q.label===filter;
+  });
+}
+
+function renderList(){
+  const done = questions.filter(q=>q.status==="triaged").length;
+  $("#progress").textContent = `${done}/${questions.length} triaged`;
+  const list = $("#list"); list.innerHTML = "";
+  for(const q of visible()){
+    const el = document.createElement("div");
+    el.className = "item" + (current && current.id===q.id ? " sel":"");
+    const lbl = q.label ? `<span class="pill lbl-${q.label}">${LABELS[q.label]}</span>` : "";
+    el.innerHTML = `<div class="top">
+        <span class="dot ${q.status==='triaged'?'triaged':''}"></span>
+        <span class="pill">${q.type}</span>${lbl}</div>
+      <div class="stem">${esc(q.stem)}</div>`;
+    el.onclick = ()=>select(q.id);
+    list.appendChild(el);
+  }
+}
+
+function esc(s){ const d=document.createElement("div"); d.textContent=s||""; return d.innerHTML; }
+
+async function select(id){
+  current = await api("/api/questions/"+id);
+  chatHistory = []; $("#msgs").innerHTML = "";
+  pendingLabel = current.label; pendingArtifact = current.artifact;
+  renderCenter(); renderTriage(); renderList();
+}
+
+function renderCenter(){
+  const r = current; const c = $("#center");
+  let choices = "";
+  if(r.type==="mc" || r.type==="mcr"){
+    choices = r.choices.map(ch=>{
+      let cls="choice", mk="";
+      if(ch.correct){cls+=" correct"; mk="✓";}
+      else if(ch.selected){cls+=" you-wrong"; mk="✗";}
+      const you = ch.selected ? `<span class="you-tag">your answer</span>`:"";
+      return `<div class="${cls}"><span class="mk">${mk||"·"}</span><span>${esc(ch.text)}</span>${you}</div>`;
+    }).join("");
+  } else if(r.type==="matrix"){
+    const rows = r.matrix.rows.map(row=>`<tr>
+      <td>${esc(row.label)}</td>
+      <td class="${row.got_correct?'ok':'no'}">${esc(row.selected)}</td>
+      <td>${esc(row.correct||"see explanation")}</td></tr>`).join("");
+    choices = `<table class="matrix"><tr><th>Finding</th><th>Your answer</th><th>Correct</th></tr>${rows}</table>`;
+  } else if(r.type==="mpmc"){
+    choices = r.mpmc.map((p,i)=>`<div class="choice ${p.got_correct?'correct':'you-wrong'}">
+      <span class="mk">${i+1}</span><span><b>${esc(p.part)}</b><br>
+      <span class="mut">your answer:</span> ${esc(p.selected)} ${p.got_correct?'✓':'✗'}</span></div>`).join("")
+      + `<div class="hint">Correct answers are in the explanation below.</div>`;
+  } else if(r.type==="build_list"){
+    choices = "<div class='mut' style='margin-bottom:4px'>Correct order:</div>"
+      + r.build_list.correct_sequence.map((s,i)=>`<div class="choice correct">
+      <span class="mk">${i+1}</span><span>${esc(s)}</span></div>`).join("");
+  }
+  c.innerHTML = `
+    <div class="row"><span class="pill">${r.type}</span>
+      <span class="mut">${esc(r.category)}</span></div>
+    <h2 style="margin-top:10px">${esc(r.stem)}</h2>
+    ${choices}
+    <div class="expl"><strong>Explanation</strong><br>${esc(r.explanation)}</div>
+    ${r.reference?`<div class="ref">Reference: ${esc(r.reference)}</div>`:""}`;
+}
+
+function renderTriage(){
+  for(const b of document.querySelectorAll(".lbl"))
+    b.classList.toggle("active", b.dataset.label===pendingLabel);
+  $("#tags").value = (current.tags||[]).join(", ");
+  $("#notes").value = current.notes||"";
+  renderArtifact();
+}
+
+const FIELDS = {
+  knowledge_gap:[["front","Front (question)"],["back","Back (answer/fact)"]],
+  logic_priority:[["situation","Situation (when this applies)"],["principle","Principle (if X, do Y)"],["why","Why"]],
+  misread:[["what_i_misread","What I misread"],["the_trap","Pattern to watch for"]],
+};
+
+function renderArtifact(){
+  const box = $("#artifact"); box.innerHTML="";
+  if(!pendingLabel){ return; }
+  const fields = FIELDS[pendingLabel];
+  const a = (pendingArtifact && !pendingArtifact._error) ? pendingArtifact : {};
+  const head = document.createElement("div");
+  head.className="row"; head.style.margin="12px 0 2px";
+  head.innerHTML = `<strong class="grow">${LABELS[pendingLabel]} artifact</strong>`;
+  const draftBtn = document.createElement("button");
+  draftBtn.textContent = "Draft with Claude"; draftBtn.style.fontSize="12px";
+  draftBtn.onclick = draftArtifact; head.appendChild(draftBtn);
+  box.appendChild(head);
+  for(const [key,label] of fields){
+    const l = document.createElement("label"); l.textContent=label;
+    const t = document.createElement("textarea"); t.rows = key==="back"||key==="principle"?3:2;
+    t.value = a[key]||""; t.dataset.key=key; t.className="afield";
+    box.appendChild(l); box.appendChild(t);
+  }
+  if(pendingArtifact && pendingArtifact._error){
+    const e=document.createElement("div"); e.className="hint"; e.style.color="var(--bad)";
+    e.textContent = pendingArtifact._error; box.appendChild(e);
+  }
+}
+
+function collectArtifact(){
+  if(!pendingLabel) return null;
+  const a={}; for(const t of document.querySelectorAll(".afield")) a[t.dataset.key]=t.value.trim();
+  return a;
+}
+
+async function draftArtifact(){
+  if(!pendingLabel) return;
+  const box=$("#artifact"); const head=box.querySelector("button");
+  if(head){head.textContent="Drafting…"; head.disabled=true;}
+  pendingArtifact = await api("/api/draft",{method:"POST",
+    headers:{"Content-Type":"application/json"},
+    body:JSON.stringify({id:current.id,label:pendingLabel})});
+  renderArtifact();
+}
+
+for(const b of document.querySelectorAll(".lbl")){
+  b.onclick = ()=>{ pendingLabel = (pendingLabel===b.dataset.label)?null:b.dataset.label;
+    pendingArtifact = (pendingLabel===current.label)?current.artifact:null;
+    renderTriage(); };
+}
+
+$("#save").onclick = async ()=>{
+  const tags = $("#tags").value.split(",").map(s=>s.trim()).filter(Boolean);
+  const patch = {label:pendingLabel, tags, notes:$("#notes").value,
+    artifact:collectArtifact(), status: pendingLabel ? "triaged":"untriaged"};
+  current = await api("/api/triage/"+current.id,{method:"POST",
+    headers:{"Content-Type":"application/json"}, body:JSON.stringify(patch)});
+  const q = questions.find(x=>x.id===current.id);
+  Object.assign(q,{status:current.status,label:current.label,tags:current.tags});
+  $("#save").textContent="Saved ✓"; setTimeout(()=>$("#save").textContent="Save triage",1200);
+  renderList();
+};
+
+$("#export").onclick = async ()=>{
+  const c = await api("/api/export",{method:"POST"});
+  $("#exportmsg").textContent =
+    `flashcards ${c.flashcards} · rules ${c.decision_rules} · misread ${c.misread_patterns}`
+    + (c.untriaged?` · ${c.untriaged} left`:"");
+};
+
+// --- chat (SSE) ---
+$("#chatform").onsubmit = async (e)=>{
+  e.preventDefault();
+  const text = $("#chatin").value.trim(); if(!text||!current) return;
+  $("#chatin").value="";
+  addMsg("user", text); chatHistory.push({role:"user",content:text});
+  const node = addMsg("assistant","");
+  let acc="";
+  const resp = await fetch("/api/chat",{method:"POST",
+    headers:{"Content-Type":"application/json"},
+    body:JSON.stringify({id:current.id, messages:chatHistory})});
+  const reader = resp.body.getReader(); const dec=new TextDecoder(); let buf="";
+  while(true){
+    const {value,done}=await reader.read(); if(done) break;
+    buf += dec.decode(value,{stream:true});
+    let i; while((i=buf.indexOf("\n\n"))>=0){
+      const line=buf.slice(0,i).trim(); buf=buf.slice(i+2);
+      if(!line.startsWith("data:")) continue;
+      const data=line.slice(5).trim();
+      if(data==="[DONE]") continue;
+      try{ const t=JSON.parse(data).text; acc+=t; node.textContent=acc;
+        $("#msgs").scrollTop=$("#msgs").scrollHeight; }catch{}
+    }
+  }
+  chatHistory.push({role:"assistant",content:acc});
+};
+
+function addMsg(role,text){
+  const d=document.createElement("div"); d.className="msg "+role; d.textContent=text;
+  $("#msgs").appendChild(d); $("#msgs").scrollTop=$("#msgs").scrollHeight; return d;
+}
+
+init();
+</script>
+</body>
+</html>

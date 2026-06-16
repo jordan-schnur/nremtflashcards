@@ -1,0 +1,2722 @@
+[
+  {
+    "id": "Q3HgrlvyMS",
+    "source_file": "Review _ Pocket Prep.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=Q3HgrlvyMS&quizId=qNEdnMGyBU&type=All",
+    "type": "mcr",
+    "category": "Obstetrics/Gynecology, Pediatrics, Special Populations",
+    "stem": "You have assisted in the delivery of a newborn without complications. The placenta has not yet been delivered. What are the appropriate actions for managing placenta delivery and transport? Select the two answer options which are correct.",
+    "explanation": "Initiating transport without waiting for the placenta is the standard approach, as the placenta typically delivers within 30 minutes, and waiting on scene is unnecessary. Once the newborn is stable, transport should begin, allowing delivery of the placenta en route if it has not already. Note that some protocols may allow a brief scene wait of up to 20 minutes when both mother and newborn are stable; however, initiating transport without waiting reflects current standard practice. If the placenta delivers during transport, wrapping the cord and placenta together in a towel and placing them in a plastic bag preserves the intact afterbirth for physician inspection at the hospital. Hospital staff must examine the entire placenta to confirm no tissue has been retained in the uterus, as retained placental fragments can cause prolonged bleeding and infection. Waiting on scene until the placenta delivers delays definitive care and increases the risk of maternal bleeding without the resources available at a medical facility. Placenta delivery can take up to 30 minutes or longer, making an open-ended wait inappropriate for both the mother and the newborn. The cord and placenta must be transported together as a unit. Cutting the cord from the placenta before transport separates the tissues the hospital team needs for a complete inspection. If any portion of the placenta has been retained inside the uterus, this can only be confirmed by examining the placenta and cord together. Pulling on the umbilical cord to hasten placenta delivery is dangerous and must never be attempted. Traction on the cord can tear the cord itself, cause partial or complete placental avulsion , or trigger uterine inversion , all of which can produce life-threatening hemorrhage .",
+    "reference": "Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 1281-1282.",
+    "keywords": [
+      "Placenta",
+      "hemorrhage",
+      "placenta",
+      "placental avulsion",
+      "retained placental fragments",
+      "umbilical cord",
+      "uterine inversion"
+    ],
+    "choices": [
+      {
+        "text": "Wait on the scene until the placenta delivers.",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "If the placenta is delivered en route, cut the umbilical cord from the placenta and transport the placenta and the cord separately.",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "If the placenta is delivered en route, wrap the cord and placenta in a towel and place them in a plastic bag.",
+        "correct": true,
+        "selected": true
+      },
+      {
+        "text": "Start transport of the patient and the newborn without waiting for the placenta to deliver.",
+        "correct": true,
+        "selected": false
+      },
+      {
+        "text": "Pull gently on the umbilical cord to deliver the placenta.",
+        "correct": false,
+        "selected": true
+      }
+    ],
+    "matrix": null,
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "knowledge_gap",
+    "tags": [
+      "over-selection"
+    ],
+    "notes": "Over-selected (4 of 2). On 'select the N' items, count your selections before submitting.",
+    "artifact": {
+      "front": "After an uncomplicated delivery with the placenta not yet out, how do you manage placenta delivery & transport?",
+      "back": "Start transport without waiting (placenta usually delivers <30 min, often en route). If it delivers, wrap cord + placenta together in a towel and a plastic bag for hospital inspection. Never pull on the cord; never wait on scene."
+    },
+    "correct_summary": "If the placenta is delivered en route, wrap the cord and placenta in a towel and place them in a plastic bag.; Start transport of the patient and the newborn without waiting for the placenta to deliver."
+  },
+  {
+    "id": "zK14Ngy7TD",
+    "source_file": "Review _ Pocket Prep10.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=zK14Ngy7TD&quizId=qNEdnMGyBU&type=All",
+    "type": "mc",
+    "category": "Cardiology & Resuscitation",
+    "stem": "You are performing CPR on a 54-year-old male found unresponsive in cardiac arrest. Your partner, fatiguing after two minutes of compressions, asks you to confirm the correct compression depth to ensure adequate perfusion . What is the correct depth for adult chest compressions?",
+    "explanation": "Correct answer: At least 2 inches (5 cm) The 2025 AHA BLS guidelines specify that adult chest compressions should reach a minimum depth of 2 inches (5 cm) to generate adequate perfusion pressure for the brain and heart. Compressions that are too shallow fail to create sufficient pressure to move blood through the cardiovascular system. The recommended range is 2 to 2.4 inches (5 to 6 cm), with compressions at or above 2.4 inches potentially reducing effectiveness and increasing the risk of injury. Compressing at a rate of 100 to 120 per minute with complete chest recoil between compressions maximizes the benefit of each compression cycle. A depth of 1.5 inches (4 cm) is insufficient to generate effective blood flow in adults. Compressions at this depth fall below the recommended minimum and will not produce the perfusion pressure needed to sustain cerebral and coronary circulation during cardiac arrest. The 2025 AHA BLS guidelines identify 2.4 inches (6 cm) as the upper limit of recommended compression depth, not the minimum. Compressions exceeding this depth may reduce effectiveness and increase the risk of thoracic injury . Aiming to reach at least 2.4 inches as a target would risk consistently exceeding the recommended maximum. The 2 inches (5 cm) guideline is a minimum depth requirement, not a cue-based stopping point based on perceived resistance. Chest resistance varies by patient size, body composition, and chest wall compliance . Relying on felt resistance rather than achieving the required depth risks inadequate perfusion, particularly in patients with stiff chest walls.",
+    "reference": "Emergency Care, 14th Edition (ISBN 978-0136681168) . Pg 592. Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 567-568. BLS Provider Manual, 2025 (ISBN 978-1684723102), Pg 18.",
+    "keywords": [
+      "adequate perfusion",
+      "chest wall compliance",
+      "complete chest recoil",
+      "coronary circulation",
+      "perfusion pressure",
+      "thoracic injury"
+    ],
+    "choices": [
+      {
+        "text": "At least 2.4 inches (6 cm)",
+        "correct": false,
+        "selected": false
+      },
+      {
+        "text": "At least 2 inches, stopping when you feel the chest resist",
+        "correct": false,
+        "selected": false
+      },
+      {
+        "text": "At least 1.5 inches (4 cm)",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "At least 2 inches (5 cm)",
+        "correct": true,
+        "selected": false
+      }
+    ],
+    "matrix": null,
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "knowledge_gap",
+    "tags": [],
+    "notes": "",
+    "artifact": {
+      "front": "Correct depth for adult chest compressions?",
+      "back": "At least 2 inches (5 cm); recommended range 2–2.4 in (5–6 cm). 1.5 in (4 cm) is too shallow."
+    },
+    "correct_summary": "At least 2 inches (5 cm)"
+  },
+  {
+    "id": "hB3ryebCtM",
+    "source_file": "Review _ Pocket Prep11.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=hB3ryebCtM&quizId=qNEdnMGyBU&type=All",
+    "type": "matrix",
+    "category": "Cardiology & Resuscitation",
+    "stem": "For each of the following clinical findings, indicate whether it is more consistent with acute myocardial infarction (AMI) or unstable angina. Select one answer per row.",
+    "explanation": "Hypotension accompanying chest pain: AMI. As seen in this patient, hypotension during chest pain reflects a significant loss of myocardial function from tissue necrosis . The infarcted myocardium cannot maintain adequate cardiac output , causing blood pressure to drop. Unstable angina produces temporary ischemia without myocardial death, and does not typically compromise hemodynamics . Chest pain that resolves completely before or shortly after EMS arrival: Unstable Angina. Spontaneous resolution of symptoms is the key clinical differentiator between angina and AMI at the EMT level. By definition, the ischemia of angina is temporary and can subside on its own; symptoms of AMI reflect ongoing myocardial injury and do not typically resolve without definitive intervention. Bilateral crackles in the lung bases during a chest pain episode: AMI. As seen in this patient, crackles in both lung bases indicate pulmonary edema from elevated left-sided filling pressures . This occurs when a damaged left ventricle cannot move blood forward, causing fluid to back up into the pulmonary vasculature . Unstable angina does not cause this level of hemodynamic compromise. Vital signs that remain stable throughout the chest pain episode: Unstable Angina. Hemodynamic stability during chest pain indicates that cardiac output and perfusion are maintained. This is consistent with transient ischemia that does not damage the myocardium. The deteriorating vital signs seen in this patient are absent in unstable angina precisely because no tissue death has occurred. Chest pain that persists at rest without improvement: AMI. As seen in this patient, ongoing chest pain that does not resolve at rest reflects continuing myocardial injury from a sustained coronary occlusion . Angina, even in its unstable form, is driven by a temporary demand-supply mismatch that can be resolved; persistent, unrelenting pain indicates infarction is underway. Chest pain that is new in onset or has become more frequent than prior episodes: Unstable Angina. Unstable angina is defined clinically by a change in the previous anginal pattern , including new onset, increased frequency, greater severity, or lower exertional threshold . This represents progressive coronary disease without complete occlusion and without the hemodynamic and pulmonary consequences seen in this patient's presentation.",
+    "reference": "Emergency Care, 14th Edition (ISBN 978-0136681168) . Pg 556, 559, 571. Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 699, 724-725.",
+    "keywords": [
+      "anginal pattern",
+      "cardiac output",
+      "demand-supply mismatch",
+      "exertional threshold",
+      "hemodynamics",
+      "ischemia",
+      "left ventricle",
+      "left-sided filling pressures",
+      "myocardial function",
+      "myocardial injury",
+      "perfusion",
+      "progressive coronary disease",
+      "pulmonary edema",
+      "pulmonary vasculature",
+      "sustained coronary occlusion",
+      "tissue necrosis"
+    ],
+    "choices": [],
+    "matrix": {
+      "columns": [
+        "Acute Myocardial Infarction (AMI)",
+        "Unstable Angina"
+      ],
+      "rows": [
+        {
+          "label": "Hypotension accompanying chest pain",
+          "selected": "Acute Myocardial Infarction (AMI)",
+          "got_correct": true,
+          "correct": "Acute Myocardial Infarction (AMI)"
+        },
+        {
+          "label": "Chest pain that resolves completely before or shortly after EMS arrival",
+          "selected": "Unstable Angina",
+          "got_correct": true,
+          "correct": "Unstable Angina"
+        },
+        {
+          "label": "Bilateral crackles in the lung bases during a chest pain episode",
+          "selected": "Acute Myocardial Infarction (AMI)",
+          "got_correct": true,
+          "correct": "Acute Myocardial Infarction (AMI)"
+        },
+        {
+          "label": "Vital signs that remain stable throughout the chest pain episode",
+          "selected": "Unstable Angina",
+          "got_correct": true,
+          "correct": "Unstable Angina"
+        },
+        {
+          "label": "Chest pain that persists at rest without improvement",
+          "selected": "Acute Myocardial Infarction (AMI)",
+          "got_correct": true,
+          "correct": "Acute Myocardial Infarction (AMI)"
+        },
+        {
+          "label": "Chest pain that is new in onset or has become more frequent than prior episodes",
+          "selected": "Acute Myocardial Infarction (AMI)",
+          "got_correct": false,
+          "correct": "Unstable Angina"
+        }
+      ]
+    },
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "knowledge_gap",
+    "tags": [],
+    "notes": "",
+    "artifact": {
+      "front": "\"Chest pain that is new in onset or more frequent than before\" — AMI or unstable angina?",
+      "back": "Unstable angina — defined by a *change* in the anginal pattern (new, more frequent, more severe, lower threshold) without tissue death."
+    },
+    "correct_summary": "Hypotension accompanying chest pain -> Acute Myocardial Infarction (AMI); Chest pain that resolves completely before or shortly after EMS arrival -> Unstable Angina; Bilateral crackles in the lung bases during a chest pain episode -> Acute Myocardial Infarction (AMI); Vital signs that remain stable throughout the chest pain episode -> Unstable Angina; Chest pain that persists at rest without improvement -> Acute Myocardial Infarction (AMI); Chest pain that is new in onset or has become more frequent than prior episodes -> Unstable Angina"
+  },
+  {
+    "id": "pl4XJMbBx1",
+    "source_file": "Review _ Pocket Prep12.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=pl4XJMbBx1&quizId=qNEdnMGyBU&type=All",
+    "type": "mcr",
+    "category": "Airway, Respiration & Ventilation",
+    "stem": "Which of the following structures are considered part of the lower airway ? Select the three answer options which are correct.",
+    "explanation": "The trachea extends from the cricoid cartilage into the thoracic cavity, where it bifurcates at the carina into the right and left mainstem bronchi . C-shaped cartilage rings reinforce it and maintain airway patency . The right and left mainstem bronchi branch directly from the trachea and carry air into each lung. The right mainstem bronchus is shorter and more vertically oriented, making it the more common site for foreign body aspiration or unintended tube displacement . Bronchioles are small-caliber airways that branch from the bronchi and lack cartilage, relying on smooth muscle to regulate airflow. Their capacity to constrict or dilate is clinically significant in conditions such as asthma. The larynx marks the anatomical boundary between the upper and lower airways. It sits immediately above the trachea, contains the vocal cords, and is classified as an upper airway structure. The epiglottis is a cartilaginous flap in the upper airway that covers the larynx during swallowing to prevent aspiration. It is located proximal to the trachea and is not part of the lower airway . The pharynx is an upper airway structure that serves as a shared passageway for air and food. It is divided into the nasopharynx , oropharynx , and hypopharynx , all of which are proximal to the larynx and not part of the lower airway .",
+    "reference": "Emergency Care, 14th Edition (ISBN 978-0136681168) . Pg 127, 203, 205. Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 185, 406, 641.",
+    "keywords": [
+      "Bronchioles",
+      "airway patency",
+      "carina",
+      "cricoid cartilage",
+      "epiglottis",
+      "foreign body aspiration",
+      "hypopharynx",
+      "larynx",
+      "lower airway",
+      "mainstem bronchi",
+      "nasopharynx",
+      "oropharynx",
+      "pharynx",
+      "smooth muscle",
+      "tube displacement",
+      "upper airway"
+    ],
+    "choices": [
+      {
+        "text": "Main bronchus",
+        "correct": true,
+        "selected": false
+      },
+      {
+        "text": "Epiglottis",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "Larynx",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "Pharynx",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "Bronchioles",
+        "correct": true,
+        "selected": true
+      },
+      {
+        "text": "Trachea",
+        "correct": true,
+        "selected": true
+      }
+    ],
+    "matrix": null,
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "knowledge_gap",
+    "tags": [
+      "over-selection"
+    ],
+    "notes": "Over-selected (5 of 3). On 'select the N' items, count your selections before submitting.",
+    "artifact": {
+      "front": "Which structures are part of the LOWER airway?",
+      "back": "Trachea, main (mainstem) bronchi, bronchioles. Upper airway = pharynx, larynx, epiglottis — the larynx is the dividing line."
+    },
+    "correct_summary": "Main bronchus; Bronchioles; Trachea"
+  },
+  {
+    "id": "vEGNEc8OLT",
+    "source_file": "Review _ Pocket Prep13.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=vEGNEc8OLT&quizId=qNEdnMGyBU&type=All",
+    "type": "mc",
+    "category": "Obstetrics/Gynecology, Pediatrics, Special Populations",
+    "stem": "You respond to a call for a 22-year-old female in active labor . On arrival, you find her in a bathtub, and she states she can feel part of the baby coming out. Inspection reveals an arm presenting from the vagina. How should you position the patient for transport?",
+    "explanation": "Correct answer: On her back with her pelvis elevated above her head A limb presentation cannot be delivered in the prehospital setting and represents a surgical emergency . Positioning the mother supine with her pelvis elevated above the level of her head uses gravity to reduce pressure on the birth canal and decrease the likelihood of further descent of the limb. The EMT should not attempt to pull on the limb or reinsert it into the vagina. The exposed limb should be covered with a sterile, moist dressing , and the mother should be transported immediately with advance notification to the receiving facility. Left lateral positioning is the standard transport position for pregnant patients because it shifts the uterus off the inferior vena cava , improving venous return to the heart. However, it does not apply here. For a limb presentation , elevating the pelvis above the head takes priority because it reduces pressure on the birth canal and slows delivery, whereas lateral positioning does not. The knee-chest position , in which the patient kneels and leans forward with her face down, is used to relieve pressure on a prolapsed umbilical cord . It is not appropriate for a limb presentation , where the goal is pelvis elevation rather than redistributing the weight of the fetus off the cord. Confusing these two positioning strategies in an abnormal delivery can have serious consequences. Positioning the patient supine without elevating the pelvis does not leverage gravity to reduce pressure on the birth canal . The pelvis must be elevated specifically to reduce the progression of delivery and minimize pressure on the presenting limb during transport.",
+    "reference": "Emergency Care, 14th Edition (ISBN 978-0136681168) . Pg 1081-1082. Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 1288, 1294.",
+    "keywords": [
+      "Left lateral positioning",
+      "abnormal delivery",
+      "active labor",
+      "advance notification",
+      "birth canal",
+      "inferior vena cava",
+      "knee-chest position",
+      "limb presentation",
+      "prehospital setting",
+      "prolapsed umbilical cord",
+      "sterile",
+      "supine",
+      "surgical emergency",
+      "venous return"
+    ],
+    "choices": [
+      {
+        "text": "On her back with her pelvis level",
+        "correct": false,
+        "selected": false
+      },
+      {
+        "text": "In the knee-chest position (kneeling forward with her face down)",
+        "correct": false,
+        "selected": false
+      },
+      {
+        "text": "On her left side",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "On her back with her pelvis elevated above her head",
+        "correct": true,
+        "selected": false
+      }
+    ],
+    "matrix": null,
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "knowledge_gap",
+    "tags": [
+      "borderline"
+    ],
+    "notes": "",
+    "artifact": {
+      "front": "Transport position for a limb (arm) presentation?",
+      "back": "Supine with pelvis elevated *above the head* (gravity reduces pressure on the birth canal). Not left-lateral (that's routine pregnancy transport); knee-chest is for prolapsed cord."
+    },
+    "correct_summary": "On her back with her pelvis elevated above her head"
+  },
+  {
+    "id": "PkHERzrOje",
+    "source_file": "Review _ Pocket Prep14.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=PkHERzrOje&quizId=qNEdnMGyBU&type=All",
+    "type": "matrix",
+    "category": "Obstetrics/Gynecology, Pediatrics, Special Populations",
+    "stem": "Classify each patient presentation by the most likely obstetric complication. Select one answer per row.",
+    "explanation": "A 30-week pregnant patient reports sudden, severe abdominal pain with a rigid, board-like abdomen and light vaginal bleeding. She has a history of hypertension. Abruptio Placentae: Premature placental separation classically presents with sudden severe abdominal pain and a rigid or board-like uterus on palpation. Vaginal bleeding may appear minimal because hemorrhage is often concealed behind the separated placenta. Hypertension is one of the most common predisposing factors, and the combination of severe pain and a rigid abdomen in the third trimester is the hallmark presentation. A 34-week pregnant patient reports painless, bright red vaginal bleeding that started while she was resting. She denies contractions or abdominal pain. Placenta Previa: When the placenta implants over or near the cervical opening , dilation of the cervix tears the placental tissue and causes painless, bright red vaginal bleeding. There are no contractions or abdominal tenderness. The absence of pain in a third-trimester patient with significant vaginal bleeding is the key distinguishing feature that points away from abruptio placentae. A patient reports sudden, severe right-sided lower abdominal pain and vaginal spotting. She believes she is approximately 6 weeks pregnant, but it has not been confirmed by a physician. Ectopic Pregnancy: Before the fallopian tube ruptures, an ectopic pregnancy causes increasing one-sided lower abdominal pain as the tube distends. Vaginal bleeding is typically light spotting rather than heavy flow. Any patient of reproductive age with one-sided pelvic pain and an early or unconfirmed pregnancy should be treated as a possible ectopic until the diagnosis is ruled out. A 36-week pregnant patient was involved in a moderate-speed collision. She now reports increasing abdominal tenderness, and her uterus feels rigid on palpation. She shows signs of shock despite minimal visible vaginal bleeding. Abruptio Placentae: Blunt abdominal trauma in a pregnant patient is a well-recognized cause of premature placental separation. The signs may be deceptive because internal hemorrhage can cause significant hypovolemic shock with little or no visible external vaginal bleeding. A rigid, tender uterus following trauma in the third trimester is a strong indicator of abruptio placentae, and the index of suspicion must remain high even when the mechanism seems minor. A patient with a missed period reports sudden left-sided lower abdominal pain and is found to be pale, diaphoretic , and hypotensive. She has a history of a prior ectopic pregnancy. Ectopic Pregnancy: When a fallopian tube ruptures, the patient rapidly develops signs of significant internal hemorrhage, including hypotension, pallor, and diaphoresis. A history of prior ectopic pregnancy is a major risk factor. In a patient with a missed period , one-sided abdominal pain, and systemic signs of shock, ruptured ectopic pregnancy must be suspected and rapid transport initiated.",
+    "reference": "Emergency Care, 14th Edition (ISBN 978-0136681168) . Pg 1088-1090. Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 1263-1264.",
+    "keywords": [
+      "Blunt abdominal trauma",
+      "board-like abdomen",
+      "cervical opening",
+      "diaphoretic",
+      "hypovolemic shock",
+      "index of suspicion",
+      "mechanism",
+      "missed period",
+      "rapid transport",
+      "reproductive age",
+      "third trimester"
+    ],
+    "choices": [],
+    "matrix": {
+      "columns": [
+        "Abruptio Placentae",
+        "Ectopic Pregnancy",
+        "Placenta Previa"
+      ],
+      "rows": [
+        {
+          "label": "A 30-week pregnant patient reports sudden, severe abdominal pain with a rigid, board-like abdomen and light vaginal bleeding. She has a history of hypertension.",
+          "selected": "Placenta Previa",
+          "got_correct": false,
+          "correct": null
+        },
+        {
+          "label": "A 34-week pregnant patient reports painless, bright red vaginal bleeding that started while she was resting. She denies contractions or abdominal pain.",
+          "selected": "Placenta Previa",
+          "got_correct": true,
+          "correct": "Placenta Previa"
+        },
+        {
+          "label": "A patient reports sudden, severe right-sided lower abdominal pain and vaginal spotting. She believes she is approximately 6 weeks pregnant, but it has not been confirmed by a physician.",
+          "selected": "Ectopic Pregnancy",
+          "got_correct": true,
+          "correct": "Ectopic Pregnancy"
+        },
+        {
+          "label": "A 36-week pregnant patient was involved in a moderate-speed collision. She now reports increasing abdominal tenderness, and her uterus feels rigid on palpation. She shows signs of shock despite minimal visible vaginal bleeding.",
+          "selected": "Abruptio Placentae",
+          "got_correct": true,
+          "correct": "Abruptio Placentae"
+        },
+        {
+          "label": "A patient with a missed period reports sudden left-sided lower abdominal pain and is found to be pale, diaphoretic, and hypotensive. She has a history of a prior ectopic pregnancy.",
+          "selected": "Ectopic Pregnancy",
+          "got_correct": true,
+          "correct": "Ectopic Pregnancy"
+        }
+      ]
+    },
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "knowledge_gap",
+    "tags": [],
+    "notes": "",
+    "artifact": {
+      "front": "Sudden severe abdominal pain + rigid \"board-like\" abdomen + hypertension in the 3rd trimester — which OB emergency?",
+      "back": "Abruptio placentae (painful, rigid uterus, bleeding often concealed). Contrast placenta previa = *painless* bright-red bleeding."
+    },
+    "correct_summary": "A 30-week pregnant patient reports sudden, severe abdominal pain with a rigid, board-like abdomen and light vaginal bleeding. She has a history of hypertension. -> (see explanation); A 34-week pregnant patient reports painless, bright red vaginal bleeding that started while she was resting. She denies contractions or abdominal pain. -> Placenta Previa; A patient reports sudden, severe right-sided lower abdominal pain and vaginal spotting. She believes she is approximately 6 weeks pregnant, but it has not been confirmed by a physician. -> Ectopic Pregnancy; A 36-week pregnant patient was involved in a moderate-speed collision. She now reports increasing abdominal tenderness, and her uterus feels rigid on palpation. She shows signs of shock despite minimal visible vaginal bleeding. -> Abruptio Placentae; A patient with a missed period reports sudden left-sided lower abdominal pain and is found to be pale, diaphoretic, and hypotensive. She has a history of a prior ectopic pregnancy. -> Ectopic Pregnancy"
+  },
+  {
+    "id": "bV87jUkGzq",
+    "source_file": "Review _ Pocket Prep15.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=bV87jUkGzq&quizId=qNEdnMGyBU&type=All",
+    "type": "mc",
+    "category": "Primary Assessment",
+    "stem": "You are called to a fitness center for a 62-year-old patient who suddenly collapsed while exercising. Bystanders report the patient became pale, lost consciousness, and was guided to the floor without striking the head or neck. The patient is unresponsive and apneic and has no visible blood, vomitus , or foreign material in the mouth. As your partner brings the ventilation equipment and automated external defibrillator , which airway action should you perform first?",
+    "explanation": "Correct answer: Perform a head tilt, chin lift maneuver to open the airway In an unresponsive , apneic patient without evidence of trauma or visible obstruction, airway blockage is commonly caused by loss of muscle tone that allows the tongue to fall back against the pharynx . The head tilt, chin lift maneuver moves the mandible and tongue forward, opening the airway , so ventilation can be provided. This is the appropriate first airway action in this scenario because the patient was guided to the floor, and there is no indication of head, neck, or spine injury. A jaw thrust is preferred when a cervical spine injury is suspected because it can open the airway while limiting neck movement. In this case, choosing it based only on the fact that the patient collapsed would overemphasize an unsupported trauma concern and may make the initial airway opening more difficult. An oropharyngeal airway can help maintain airway patency in an unresponsive patient without a gag reflex , but it is an adjunct to manual airway opening . Attempting to place it before repositioning the airway can delay ventilation and may fail if the tongue is still obstructing the pharynx . Suction is indicated when secretions , vomitus , blood, or other material are present or suspected because of airway sounds and contamination. Routine suctioning when the mouth is clear delays the immediate maneuver most likely to correct the obstruction and can prolong hypoxia .",
+    "reference": "Emergency Care, 14th Edition (ISBN 978-0136681168) . Pg 212-213. Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 414, 426. BLS Provider Manual, 2025 (ISBN 978-1684723102), Pg 24.",
+    "keywords": [
+      "Suction",
+      "adjunct",
+      "airway",
+      "airway blockage",
+      "airway patency",
+      "apneic",
+      "automated external defibrillator",
+      "cervical spine injury",
+      "foreign material",
+      "gag reflex",
+      "hypoxia",
+      "jaw thrust",
+      "loss of muscle tone",
+      "mandible",
+      "manual airway opening",
+      "oropharyngeal airway",
+      "pharynx",
+      "secretions",
+      "unresponsive",
+      "ventilation",
+      "ventilation equipment",
+      "vomitus"
+    ],
+    "choices": [
+      {
+        "text": "Insert an oropharyngeal airway before repositioning the head",
+        "correct": false,
+        "selected": false
+      },
+      {
+        "text": "Suction the mouth and pharynx before any manual airway maneuver",
+        "correct": false,
+        "selected": false
+      },
+      {
+        "text": "Perform a head tilt, chin lift maneuver to open the airway",
+        "correct": true,
+        "selected": false
+      },
+      {
+        "text": "Use a jaw thrust while maintaining manual stabilization of the cervical spine",
+        "correct": false,
+        "selected": true
+      }
+    ],
+    "matrix": null,
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "logic_priority",
+    "tags": [],
+    "notes": "",
+    "artifact": {
+      "situation": "Unresponsive, apneic patient who was lowered safely, no head/neck trauma.",
+      "principle": "No suspected spinal injury → open the airway with head-tilt/chin-lift (not jaw thrust).",
+      "why": "Obstruction is the tongue; head-tilt/chin-lift opens it fastest. Reserve jaw thrust for suspected c-spine injury."
+    },
+    "correct_summary": "Perform a head tilt, chin lift maneuver to open the airway"
+  },
+  {
+    "id": "S6DKRK7EOg",
+    "source_file": "Review _ Pocket Prep16.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=S6DKRK7EOg&quizId=qNEdnMGyBU&type=All",
+    "type": "mcr",
+    "category": "Airway, Respiration & Ventilation",
+    "stem": "You are preparing to insert a nasopharyngeal airway (NPA) for a patient with a decreased level of consciousness and an intact gag reflex . What must you do before inserting the airway? Select the two answer options which are correct.",
+    "explanation": "Proper NPA sizing requires measuring from the tip of the patient's nostril to the earlobe, which corresponds to the distance from the nostril to the posterior pharynx . A correctly sized airway will extend to the base of the tongue without entering the esophagus or causing unnecessary trauma. The NPA must be lubricated with a water-soluble lubricant before insertion to reduce friction and minimize trauma to the nasal mucosa . Petroleum-based lubricants must never be used because they can cause tissue damage and are unsafe for airway management . Measuring from the corner of the mouth to the earlobe is the correct sizing method for an oropharyngeal airway (OPA), not a nasopharyngeal airway. Using OPA sizing for an NPA would result in an incorrectly sized device for the nasal passage. An absent gag reflex is not required before inserting an NPA. The NPA is specifically chosen for patients who have an intact gag reflex because it is better tolerated than an OPA. Requiring an absent gag reflex before insertion would eliminate the primary indication for this device. Airway size for an NPA is determined by anatomical measurements, not height and weight. While weight-based formulas are used in some pediatric calculations, NPA sizing is always done by measuring from the nostril to the earlobe, regardless of the patient's body size.",
+    "reference": "Emergency Care, 14th Edition (ISBN 978-0136681168) . Pg 217, 221. Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 435, 477, 607.",
+    "keywords": [
+      "Petroleum-based lubricants",
+      "absent gag reflex",
+      "airway management",
+      "base of the tongue",
+      "decreased level of consciousness",
+      "intact gag reflex",
+      "nasal mucosa",
+      "posterior pharynx"
+    ],
+    "choices": [
+      {
+        "text": "Confirm the absence of a gag reflex before inserting the airway",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "Lubricate the tip of the airway with a water-soluble lubricant",
+        "correct": true,
+        "selected": true
+      },
+      {
+        "text": "Select the appropriate airway size based on the patient's height and weight",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "Size the airway by measuring from the tip of the patient's nose to their earlobe",
+        "correct": true,
+        "selected": false
+      },
+      {
+        "text": "Size the airway by measuring from the corner of the patient's mouth to their earlobe",
+        "correct": false,
+        "selected": true
+      }
+    ],
+    "matrix": null,
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "knowledge_gap",
+    "tags": [
+      "over-selection"
+    ],
+    "notes": "Over-selected (4 of 2). On 'select the N' items, count your selections before submitting.",
+    "artifact": {
+      "front": "Before inserting an NPA, what two things must you do?",
+      "back": "Size it nose-tip → earlobe, and lubricate with a water-soluble lubricant. NPA is *used with* an intact gag reflex (no need to confirm absence). Corner-of-mouth → earlobe is OPA sizing."
+    },
+    "correct_summary": "Lubricate the tip of the airway with a water-soluble lubricant; Size the airway by measuring from the tip of the patient's nose to their earlobe"
+  },
+  {
+    "id": "2nG1elJitt",
+    "source_file": "Review _ Pocket Prep17.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=2nG1elJitt&quizId=qNEdnMGyBU&type=All",
+    "type": "mcr",
+    "category": "Obstetrics/Gynecology, Pediatrics, Special Populations",
+    "stem": "You are dispatched to the shoulder of a freeway where a patrol officer has stopped a couple for speeding. The officer reports assisting the mother with delivering her baby in the front seat of the car and requesting EMS. After ensuring scene safety and taking standard precautions , you assess the newborn. The newborn is crying, has good muscle tone , and has a heart rate greater than 100 beats per minute (bpm). How should you proceed? Select the three answer options which are correct.",
+    "explanation": "Keeping the newborn warm is a priority because newborns lose heat quickly after delivery. Cold stress can increase oxygen demand and worsen respiratory transition after birth. Drying the newborn, removing wet linens, wrapping the newborn, and using skin-to-skin contact with the mother when appropriate help maintain temperature. Transporting the newborn with the mother is appropriate when both are stable. Keeping them together supports warmth, bonding, and continued observation of both patients during transport. Separation should generally be reserved for situations in which either patient requires interventions that cannot be safely performed while they remain together. Continuous assessment is needed because a newborn can deteriorate quickly after an initially reassuring presentation. Ongoing assessment should include breathing, skin color, tone, temperature, and heart rate. A heart rate greater than 100 bpm with crying and good tone supports routine postdelivery care rather than resuscitation . Positive pressure ventilation is used when a newborn is apneic , is gasping , or has a heart rate below 100 bpm after initial steps. In this scenario, the newborn is crying, has good tone, and has a heart rate greater than 100 bpm, so assisted ventilation is not indicated. Newborn resuscitation also does not start with 100% oxygen for a stable newborn. Reassessment should be ongoing rather than delayed to a fixed 90-second interval. The heart rate is already within the expected range for a vigorous newborn, so waiting for it to become normal reflects a misunderstanding of the finding. EMTs should watch for changes in respiration , perfusion , tone, and temperature throughout care and transport. Advanced life support is generally reserved for complications such as persistent respiratory distress , poor perfusion , severe bradycardia , maternal instability, or the need for advanced interventions. A vigorous newborn with a heart rate greater than 100 bpm does not require escalation solely because of a field delivery . Local protocol may guide notification and destination decisions, but the immediate care priorities are warmth, routine monitoring, and transport with the mother.",
+    "reference": "Emergency Care, 14th Edition (ISBN 978-0136681168) . Pg 1071, 1074, 1077. Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 1282-1283, 1286.",
+    "keywords": [
+      "100% oxygen",
+      "Advanced life support",
+      "Cold stress",
+      "Local protocol",
+      "Positive pressure ventilation",
+      "apneic",
+      "assisted ventilation",
+      "bradycardia",
+      "field delivery",
+      "gasping",
+      "good muscle tone",
+      "heart rate greater than 100 beats per minute",
+      "oxygen demand",
+      "perfusion",
+      "respiration",
+      "respiratory distress",
+      "respiratory transition",
+      "resuscitation",
+      "routine postdelivery care",
+      "scene safety",
+      "skin-to-skin contact",
+      "standard precautions"
+    ],
+    "choices": [
+      {
+        "text": "Assess the newborn every 90 seconds until the heart rate is normal",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "Assess the newborn continuously",
+        "correct": true,
+        "selected": false
+      },
+      {
+        "text": "Keep the newborn warm",
+        "correct": true,
+        "selected": true
+      },
+      {
+        "text": "Transport the newborn with the mother",
+        "correct": true,
+        "selected": true
+      },
+      {
+        "text": "Begin assisted ventilation with a bag-valve mask (BVM) and 100% oxygen",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "Call for ALS backup if available",
+        "correct": false,
+        "selected": true
+      }
+    ],
+    "matrix": null,
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "knowledge_gap",
+    "tags": [
+      "over-selection"
+    ],
+    "notes": "Over-selected (5 of 3). On 'select the N' items, count your selections before submitting.",
+    "artifact": {
+      "front": "Care for a vigorous newborn (crying, good tone, HR >100)?",
+      "back": "Keep warm, transport with mother, assess continuously. No BVM/100% O2, no ALS, no fixed 90-sec checks — those are for HR <100, apnea, or gasping."
+    },
+    "correct_summary": "Assess the newborn continuously; Keep the newborn warm; Transport the newborn with the mother"
+  },
+  {
+    "id": "UQ4jshyu68",
+    "source_file": "Review _ Pocket Prep18.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=UQ4jshyu68&quizId=qNEdnMGyBU&type=All",
+    "type": "mcr",
+    "category": "Primary Assessment",
+    "stem": "Which of the following conditions cause distributive shock ? Select the three answer options which are correct.",
+    "explanation": "Sepsis triggers a massive systemic inflammatory response to infection, releasing mediators that cause widespread vasodilation and increased vascular permeability . The resulting pooling of blood and fluid shifts reduces effective perfusion pressure throughout the body. A spinal cord injury , particularly at a high cervical or thoracic level, disrupts the sympathetic nervous system 's control of vascular tone . Without sympathetic signaling to maintain constriction, blood vessels dilate throughout the body, causing blood pressure to fall without any loss of volume. Anaphylaxis causes rapid, widespread vasodilation and increased capillary permeability driven by histamine release from the immune response. The result is the same mechanism shared by all distributive shock : effective circulation collapses because vessels are too dilated to maintain adequate pressure. Uncontrolled hemorrhage causes hypovolemic shock , not distributive shock . The vessels remain appropriately constricted in response to volume loss; the problem is insufficient fluid to fill them, not vasodilation. Acute myocardial infarction causes cardiogenic shock when the damaged myocardium can no longer pump effectively. Vascular tone is intact; the failure is in the heart's ability to generate forward output. Pulmonary embolism causes obstructive shock by blocking blood flow through the pulmonary vasculature, preventing the right heart from pumping blood into the left heart. This is a mechanical obstruction, not a vascular or volume problem.",
+    "reference": "Emergency Care, 14th Edition (ISBN 978-0136681168) . Pg 790, 799. Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 537, 540.",
+    "keywords": [
+      "Acute myocardial infarction",
+      "Anaphylaxis",
+      "Pulmonary embolism",
+      "Sepsis",
+      "Vascular tone",
+      "cardiogenic shock",
+      "distributive shock",
+      "histamine release",
+      "hypovolemic shock",
+      "obstructive shock",
+      "perfusion pressure",
+      "spinal cord injury",
+      "sympathetic nervous system",
+      "systemic inflammatory response",
+      "vascular permeability",
+      "vascular tone"
+    ],
+    "choices": [
+      {
+        "text": "Pulmonary embolism",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "Spinal cord injury",
+        "correct": true,
+        "selected": false
+      },
+      {
+        "text": "Sepsis",
+        "correct": true,
+        "selected": true
+      },
+      {
+        "text": "Uncontrolled hemorrhage",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "Anaphylaxis",
+        "correct": true,
+        "selected": true
+      },
+      {
+        "text": "Acute myocardial infarction",
+        "correct": false,
+        "selected": true
+      }
+    ],
+    "matrix": null,
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "knowledge_gap",
+    "tags": [
+      "over-selection"
+    ],
+    "notes": "Over-selected (5 of 3). On 'select the N' items, count your selections before submitting.",
+    "artifact": {
+      "front": "Which conditions cause DISTRIBUTIVE shock?",
+      "back": "Sepsis, anaphylaxis, neurogenic (spinal cord injury) — all cause vasodilation. NOT hemorrhage (hypovolemic), AMI (cardiogenic), or PE (obstructive)."
+    },
+    "correct_summary": "Spinal cord injury; Sepsis; Anaphylaxis"
+  },
+  {
+    "id": "KkP6zDO3Lb",
+    "source_file": "Review _ Pocket Prep19.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=KkP6zDO3Lb&quizId=qNEdnMGyBU&type=All",
+    "type": "mc",
+    "category": "Primary Assessment",
+    "stem": "During the assessment of a patient injured in a fall , an EMT uses energy concepts to anticipate possible injury patterns . Which term is unrelated to those standard energy concepts ?",
+    "explanation": "Correct answer: Partial energy Partial energy is not a standard energy concept used when evaluating the mechanism of traumatic injury . In trauma assessment , EMTs consider how potential energy , kinetic energy , and work contribute to the transfer of force and tissue damage . Kinetic energy describes the energy of a moving object and increases greatly as velocity increases, which is why high-speed crashes can cause severe injury. Energy of work describes energy transfer when a force moves an object over a distance , such as when a body strikes a surface and force is delivered to tissues. Potential energy describes stored energy related to position, such as height before a fall , and helps estimate the energy that may be converted to motion during impact .",
+    "reference": "Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 898-899, 925.",
+    "keywords": [
+      "Energy of work",
+      "Kinetic energy",
+      "Potential energy",
+      "assessment",
+      "distance",
+      "energy concepts",
+      "fall",
+      "force",
+      "high-speed crashes",
+      "impact",
+      "injury patterns",
+      "kinetic energy",
+      "mechanism of traumatic injury",
+      "potential energy",
+      "tissue damage",
+      "transfer of force",
+      "trauma assessment",
+      "velocity",
+      "work"
+    ],
+    "choices": [
+      {
+        "text": "Potential energy",
+        "correct": false,
+        "selected": false
+      },
+      {
+        "text": "Energy of work",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "Kinetic energy",
+        "correct": false,
+        "selected": false
+      },
+      {
+        "text": "Partial energy",
+        "correct": true,
+        "selected": false
+      }
+    ],
+    "matrix": null,
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "knowledge_gap",
+    "tags": [],
+    "notes": "",
+    "artifact": {
+      "front": "Which energy concepts do EMTs use to anticipate injury patterns from a mechanism of injury (and which common-sounding term is NOT one)?",
+      "back": "The three real concepts are **kinetic energy** (energy of a moving object — rises sharply with speed), **potential energy** (stored energy from position/height, e.g. before a fall), and **energy of work** (force moving an object over a distance — force delivered to tissue on impact). \"Partial energy\" is not a real concept."
+    },
+    "correct_summary": "Partial energy"
+  },
+  {
+    "id": "XIPtiTWVcq",
+    "source_file": "Review _ Pocket Prep20.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=XIPtiTWVcq&quizId=qNEdnMGyBU&type=All",
+    "type": "mc",
+    "category": "Secondary Assessment",
+    "stem": "A 34-year-old patient was ejected from a motorcycle at high speed . The patient was not wearing a helmet and is unresponsive . The respiratory pattern repeatedly increases in rate and depth, then decreases, followed by a period of apnea . How would you describe this patient's breathing pattern?",
+    "explanation": "Correct answer: Cheyne-Stokes respirations Cheyne-Stokes respirations have a repeating crescendo-decrescendo pattern , in which breaths gradually become faster and deeper, then slower and shallower, followed by apnea . In an unresponsive trauma patient , this abnormal pattern can indicate serious neurologic injury and impaired control of breathing . Recognizing the full cycle is important because it suggests a central nervous system problem rather than a simple increase in respiratory rate . Kussmaul respirations are deep, rapid, and typically regular without a waxing and waning cycle or apnea . This pattern is most often a compensatory response to metabolic acidosis , such as diabetic ketoacidosis . Ataxic respirations are irregular and unpredictable, with variable rate, depth, and pauses. This pattern can occur with severe brainstem dysfunction , but it does not follow the organized crescendo-decrescendo cycle described in the scenario. Tachypneic respirations describe an increased respiratory rate only. This term does not account for the changing depth, repeating cycle, or periods of apnea seen in this patient.",
+    "reference": "Emergency Care, 14th Edition (ISBN 978-0136681168) . Pg 957. Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 418-419, 1042.",
+    "keywords": [
+      "Ataxic respirations",
+      "Kussmaul respirations",
+      "Tachypneic respirations",
+      "apnea",
+      "brainstem dysfunction",
+      "central nervous system",
+      "crescendo-decrescendo pattern",
+      "diabetic ketoacidosis",
+      "ejected from a motorcycle",
+      "high speed",
+      "impaired control of breathing",
+      "metabolic acidosis",
+      "neurologic injury",
+      "not wearing a helmet",
+      "respiratory rate",
+      "trauma patient",
+      "unresponsive"
+    ],
+    "choices": [
+      {
+        "text": "Tachypneic respirations",
+        "correct": false,
+        "selected": false
+      },
+      {
+        "text": "Kussmaul respirations",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "Ataxic respirations",
+        "correct": false,
+        "selected": false
+      },
+      {
+        "text": "Cheyne-Stokes respirations",
+        "correct": true,
+        "selected": false
+      }
+    ],
+    "matrix": null,
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "knowledge_gap",
+    "tags": [],
+    "notes": "",
+    "artifact": {
+      "front": "Breathing that crescendos then decrescendos with periods of apnea — name the pattern.",
+      "back": "Cheyne-Stokes respirations (suggests serious neuro injury). Kussmaul = deep, rapid, regular (DKA). Ataxic = irregular/unpredictable (brainstem)."
+    },
+    "correct_summary": "Cheyne-Stokes respirations"
+  },
+  {
+    "id": "yBRVx5VyVh",
+    "source_file": "Review _ Pocket Prep21.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=yBRVx5VyVh&quizId=qNEdnMGyBU&type=All",
+    "type": "mcr",
+    "category": "Primary Assessment",
+    "stem": "Which signs are included in Beck's triad in a patient with suspected cardiac tamponade ? Select the three answer options which are correct.",
+    "explanation": "Jugular vein distension occurs because blood cannot return effectively to the compressed heart. As pressure builds in the pericardial sac , venous pressure backs up into the neck veins. In the field, this finding is especially concerning after chest trauma when it appears with shock signs and muffled heart sounds. Muffled heart sounds occur because fluid or blood in the pericardial sac dampens the sound of the heart valves closing. This can be difficult to hear in a noisy environment, but it remains one of the classic findings of Beck's triad. Alongside jugular vein distension and hypotension, it supports suspicion of cardiac tamponade . Hypotension occurs because the compressed heart cannot fill normally, which reduces stroke volume and cardiac output . This is the circulatory component of Beck's triad. A narrowing pulse pressure may also occur in tamponade, but the classic triad is jugular vein distension, muffled heart sounds, and hypotension. Tracheal deviation is more strongly associated with severe tension pneumothorax . It occurs when pressure on one side of the chest shifts mediastinal structures toward the unaffected side. This is a late and unreliable sign, and it is not part of the classic tamponade triad. Increased heart rate can occur as the body tries to compensate for reduced cardiac output . Tachycardia is common in shock states, including cardiac tamponade , hemorrhage, and tension pneumothorax . Because it is nonspecific, it is not a defining finding in Beck's triad. Rapid, shallow respirations may occur with pain, anxiety, shock, or respiratory compromise. This finding can accompany chest trauma but does not specifically identify blood or fluid compressing the heart inside the pericardial sac . It should prompt continued assessment, but it is not part of Beck's triad.",
+    "reference": "Emergency Care, 14th Edition (ISBN 978-0136681168) . Pg 384, 882-883. Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 538, 548, 1101.",
+    "keywords": [
+      "Tachycardia",
+      "Tracheal deviation",
+      "cardiac output",
+      "cardiac tamponade",
+      "mediastinal structures",
+      "narrowing pulse pressure",
+      "pericardial sac",
+      "stroke volume",
+      "tension pneumothorax",
+      "venous pressure"
+    ],
+    "choices": [
+      {
+        "text": "Rapid, shallow respirations",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "Increased heart rate",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "Jugular vein distension",
+        "correct": true,
+        "selected": true
+      },
+      {
+        "text": "Muffled heart sounds",
+        "correct": true,
+        "selected": true
+      },
+      {
+        "text": "Tracheal deviation",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "Hypotension",
+        "correct": true,
+        "selected": false
+      }
+    ],
+    "matrix": null,
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "knowledge_gap",
+    "tags": [
+      "over-selection"
+    ],
+    "notes": "Over-selected (5 of 3). On 'select the N' items, count your selections before submitting.",
+    "artifact": {
+      "front": "What three signs make up Beck's triad (cardiac tamponade)?",
+      "back": "JVD, muffled heart sounds, hypotension. Not tachycardia, tracheal deviation, or rapid shallow breathing."
+    },
+    "correct_summary": "Jugular vein distension; Muffled heart sounds; Hypotension"
+  },
+  {
+    "id": "pzx6fFYWHa",
+    "source_file": "Review _ Pocket Prep22.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=pzx6fFYWHa&quizId=qNEdnMGyBU&type=All",
+    "type": "mc",
+    "category": "Obstetrics/Gynecology, Pediatrics, Special Populations",
+    "stem": "You are transporting a patient who is about 8 weeks pregnant. The patient reports light vaginal bleeding that began this morning and lower abdominal pain that was initially crampy but is now sharp and worse on the right side. The patient also feels lightheaded when sitting upright. Vital signs are blood pressure 96/60 mmHg, heart rate 118/min, respiratory rate 22/min, and skin cool and pale. The patient reports G4P0A3 . Which condition should the EMT suspect as the highest priority concern?",
+    "explanation": "Correct answer: Ectopic pregnancy An ectopic pregnancy is an implantation outside the uterus, most often in a fallopian tube, and can rupture early in pregnancy. First-trimester vaginal bleeding with unilateral lower abdominal pain , lightheadedness, tachycardia , hypotension , and cool, pale skin should raise concern for internal hemorrhage from a ruptured ectopic pregnancy. This patient's obstetric history included G4P0A3 , meaning four total pregnancies, zero viable deliveries, and three prior pregnancy losses, which indicates multiple prior losses, including known risk factors for ectopic pregnancy, such as prior tubal ligation or pelvic inflammatory disease . EMT care should focus on treating for shock , administering oxygen as indicated , minimizing scene time , and transporting promptly. Spontaneous abortion can cause first-trimester bleeding and cramping, especially in a patient with prior miscarriages. However, the unilateral sharp pain and signs of shock are more concerning for bleeding from a ruptured ectopic pregnancy than for an uncomplicated miscarriage. Abruptio placentae is a serious obstetric emergency in which the placenta separates prematurely from the uterine wall, causing pain and vaginal bleeding . However, it typically occurs after 20 weeks of gestation . At 8 weeks, the placenta has not yet fully developed in a way that produces this complication, making abruptio placentae an unlikely diagnosis at this stage of pregnancy. Round ligament pain may cause sharp, one-sided lower abdominal discomfort as the uterus changes during pregnancy. It is a benign musculoskeletal cause of pain and should not produce vaginal bleeding , hypotension , tachycardia , or cool, pale skin.",
+    "reference": "Emergency Care, 14th Edition (ISBN 978-0136681168) . Pg 734, 1055, 1089. Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 1245, 1258, 1263.",
+    "keywords": [
+      "Abruptio placentae",
+      "First-trimester",
+      "G4P0A3",
+      "Round ligament pain",
+      "Spontaneous abortion",
+      "abruptio placentae",
+      "blood pressure",
+      "first-trimester",
+      "gestation",
+      "heart rate",
+      "hypotension",
+      "internal hemorrhage",
+      "lightheaded",
+      "lower abdominal pain",
+      "minimizing scene time",
+      "obstetric history",
+      "oxygen as indicated",
+      "pelvic inflammatory disease",
+      "prior tubal ligation",
+      "respiratory rate",
+      "shock",
+      "tachycardia",
+      "unilateral lower abdominal pain",
+      "vaginal bleeding"
+    ],
+    "choices": [
+      {
+        "text": "Ectopic pregnancy",
+        "correct": true,
+        "selected": false
+      },
+      {
+        "text": "Abruptio placentae",
+        "correct": false,
+        "selected": false
+      },
+      {
+        "text": "Spontaneous abortion",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "Round ligament pain",
+        "correct": false,
+        "selected": false
+      }
+    ],
+    "matrix": null,
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "knowledge_gap",
+    "tags": [
+      "borderline"
+    ],
+    "notes": "",
+    "artifact": {
+      "front": "First-trimester pregnancy with sharp ONE-SIDED lower-abdominal pain plus signs of shock (low BP, high HR, lightheadedness) — ectopic or spontaneous abortion?",
+      "back": "Ectopic pregnancy (likely ruptured → internal hemorrhage). Ectopic = unilateral pain + shock signs, often with little external bleeding. Spontaneous abortion (miscarriage) = midline cramping with heavier vaginal bleeding, usually hemodynamically stable. Treat the ectopic for shock: minimize scene time, rapid transport."
+    },
+    "correct_summary": "Ectopic pregnancy"
+  },
+  {
+    "id": "oFfLtAleqp",
+    "source_file": "Review _ Pocket Prep23.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=oFfLtAleqp&quizId=qNEdnMGyBU&type=All",
+    "type": "mc",
+    "category": "Trauma",
+    "stem": "You are on scene with a 12-year-old female who fell while skateboarding and struck her face on a concrete curb. Two front teeth were knocked out on impact. The patient is alert and breathing adequately , and her mother is holding the intact teeth. How should the teeth be handled and transported?",
+    "explanation": "Correct answer: Handle each tooth by the crown , rinse gently with cold water if dirty, and store in tooth preservation solution , cold milk, or sterile saline . Avulsed teeth must be handled exclusively by the crown (i.e., the visible, enamel-covered portion) to avoid damaging the periodontal ligament fibers on the root surface , which are critical for successful reimplantation . If the tooth is dirty, rinse it gently with cold water only; do not scrub or wipe the root. The tooth should be stored in a commercially available tooth preservation solution , or cold milk or sterile saline , to maintain the viability of root cells during transport. The receiving facility should be notified in advance so that dental resources can be prepared. Scrubbing the root surface with gauze removes the periodontal ligament cells that must survive for reimplantation to succeed. Even a brief cleaning with gauze can cause enough mechanical damage to significantly reduce the chances of successful reattachment. Reimplantation of avulsed teeth is a dental procedure performed at the receiving facility , not a prehospital intervention . The EMT's role is to preserve the tooth and transport it promptly, not to reimplant it in the field. Dry storage causes rapid desiccation of the root surface cells, destroying the periodontal ligament fibers within minutes. Wrapping the tooth in dry gauze without a liquid storage medium will significantly reduce its viability by the time the patient reaches the hospital.",
+    "reference": "Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 1024.",
+    "keywords": [
+      "Avulsed teeth",
+      "Reimplantation",
+      "avulsed teeth",
+      "breathing adequately",
+      "crown",
+      "desiccation",
+      "periodontal ligament fibers",
+      "prehospital intervention",
+      "receiving facility",
+      "reimplantation",
+      "root surface",
+      "sterile saline",
+      "tooth preservation solution"
+    ],
+    "choices": [
+      {
+        "text": "Scrub both teeth clean with saline-soaked gauze and store them in a dry sterile container.",
+        "correct": false,
+        "selected": false
+      },
+      {
+        "text": "Wrap the teeth in dry gauze and place them in a sealed bag for the hospital staff to manage.",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "Handle each tooth by the crown, rinse gently with cold water if dirty, and store in tooth preservation solution, cold milk, or sterile saline.",
+        "correct": true,
+        "selected": false
+      },
+      {
+        "text": "Attempt to reimplant the teeth into the sockets before packaging the patient for transport.",
+        "correct": false,
+        "selected": false
+      }
+    ],
+    "matrix": null,
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "knowledge_gap",
+    "tags": [],
+    "notes": "",
+    "artifact": {
+      "front": "How do you handle and transport an avulsed (knocked-out) tooth?",
+      "back": "Handle by the crown only; rinse gently with cold water if dirty; store in tooth-preservation solution, cold milk, or sterile saline. Never scrub the root, store dry, or reimplant in the field."
+    },
+    "correct_summary": "Handle each tooth by the crown, rinse gently with cold water if dirty, and store in tooth preservation solution, cold milk, or sterile saline."
+  },
+  {
+    "id": "ktdB0smzVT",
+    "source_file": "Review _ Pocket Prep24.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=ktdB0smzVT&quizId=qNEdnMGyBU&type=All",
+    "type": "mc",
+    "category": "Primary Assessment",
+    "stem": "A 56-year-old male reports left upper quadrant pain that developed following a viral illness last week. On palpation, the EMT notes tenderness in this region. Which abdominal organ is most likely responsible for this patient's pain?",
+    "explanation": "Correct answer: The spleen The spleen is a solid organ located in the left upper quadrant and is part of the lymphatic system, where it filters blood and supports immune function. It is not a digestive organ, but it can become enlarged and tender following a viral illness as part of the immune response. Left upper quadrant tenderness in this clinical context points to the spleen as the most likely involved organ. The liver is the largest solid abdominal organ and is located in the right upper quadrant . While it is involved in digestion through bile production and in filtering toxins from the blood, its location makes it an unlikely source of left upper quadrant tenderness. The gallbladder is also located in the right upper quadrant and stores bile produced by the liver. Gallbladder-related pain typically presents in the right upper quadrant or is referred to the right shoulder, not the left upper quadrant . The pancreas lies in the retroperitoneal space behind the stomach and produces both digestive enzymes and insulin. Pancreatic pain is typically felt in the epigastric or upper central abdominal region and may radiate to the back, rather than localizing to the left upper quadrant .",
+    "reference": "Emergency Care, 14th Edition (ISBN 978-0136681168) . Pg 143, 728. Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 211, 764-765.",
+    "keywords": [
+      "Left upper quadrant",
+      "left upper quadrant",
+      "retroperitoneal space",
+      "right upper quadrant"
+    ],
+    "choices": [
+      {
+        "text": "The liver",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "The spleen",
+        "correct": true,
+        "selected": false
+      },
+      {
+        "text": "The pancreas",
+        "correct": false,
+        "selected": false
+      },
+      {
+        "text": "The gallbladder",
+        "correct": false,
+        "selected": false
+      }
+    ],
+    "matrix": null,
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "knowledge_gap",
+    "tags": [],
+    "notes": "",
+    "artifact": {
+      "front": "Left-upper-quadrant pain (esp. after a viral illness) — which organ?",
+      "back": "Spleen (LUQ). Liver/gallbladder = RUQ; pancreas = epigastric/central."
+    },
+    "correct_summary": "The spleen"
+  },
+  {
+    "id": "YiuHk2oF3s",
+    "source_file": "Review _ Pocket Prep25.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=YiuHk2oF3s&quizId=qNEdnMGyBU&type=All",
+    "type": "mcr",
+    "category": "Obstetrics/Gynecology, Pediatrics, Special Populations",
+    "stem": "You have delivered a newborn and notice a portion of the spinal cord protruding outside the body in the lumbar area. Which of the following are appropriate prehospital treatments for this newborn? Select the three answer options which are correct.",
+    "explanation": "Covering the exposed spinal cord tissue with a moist, sterile dressing is the priority intervention. The moist dressing prevents desiccation of the neural tissue , which could cause rapid, irreversible damage. After the moist dressing is applied, an occlusive dressing should be placed over it to seal the area and reduce the risk of a potentially fatal infection. Keeping the newborn dry and warm is a critical concurrent priority. Moist dressings can cause significant heat loss in neonates , whose thermoregulatory capacity is extremely limited. If moist dressings are required, the newborn should be held against a person's body or warmed by other means to offset the cooling effect. APGAR scoring at one and five minutes after birth provides a standardized assessment of the newborn's appearance, pulse, grimace, activity, and respiration. APGAR scores do not drive resuscitation decisions , but they are part of routine neonatal assessment and should be completed when they do not interfere with active treatment. A dry, sterile dressing must not be used to cover exposed spinal cord tissue. Dry dressings adhere to neural tissue and accelerate desiccation , compounding the injury to the already vulnerable spinal cord. A sterile dressing moistened with saline is the required material to protect this tissue until surgical repair can be performed. Attempting to return the protruding tissue to its normal anatomical position must never be done in the prehospital setting. The exposed neural tissue is extremely fragile, and any manipulation risks direct mechanical injury, worsening neurological damage, or introducing infection. Surgical repair in a controlled operating room environment is the only appropriate intervention for reducing the defect. Petroleum-based gauze is not the appropriate dressing for an exposed spinal cord defect. Sterile dressings moistened with saline or sterile water are the standard of care. Petroleum-based products are not indicated for exposure to neural tissue and may introduce substances that contaminate or damage the sensitive tissue.",
+    "reference": "Emergency Care, 14th Edition (ISBN 978-0136681168) . Pg 1072. Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 1282.",
+    "keywords": [
+      "APGAR scoring",
+      "Petroleum-based gauze",
+      "desiccation",
+      "moist",
+      "neonatal assessment",
+      "neonates",
+      "neural tissue",
+      "occlusive dressing",
+      "prehospital treatments",
+      "resuscitation decisions",
+      "sterile dressing moistened with saline",
+      "thermoregulatory capacity"
+    ],
+    "choices": [
+      {
+        "text": "Cover the open area of the spinal cord with a dry, sterile dressing",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "Gently attempt to return the protruding tissue to its normal position within the spinal canal",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "Calculate an APGAR score at one and five minutes after birth",
+        "correct": true,
+        "selected": true
+      },
+      {
+        "text": "Ensure the baby is dried and kept warm",
+        "correct": true,
+        "selected": true
+      },
+      {
+        "text": "Cover the open area of the spinal cord with a moist, sterile dressing",
+        "correct": true,
+        "selected": false
+      },
+      {
+        "text": "Cover the exposed tissue with petroleum-based gauze to prevent drying",
+        "correct": false,
+        "selected": true
+      }
+    ],
+    "matrix": null,
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "knowledge_gap",
+    "tags": [
+      "over-selection"
+    ],
+    "notes": "Over-selected (5 of 3). On 'select the N' items, count your selections before submitting.",
+    "artifact": {
+      "front": "Prehospital care for a newborn with exposed spinal-cord tissue (myelomeningocele)?",
+      "back": "Cover with a *moist* sterile dressing; dry and keep the baby warm; do APGAR at 1 & 5 min. Never push the tissue back in; don't use dry or petroleum gauze on the cord."
+    },
+    "correct_summary": "Calculate an APGAR score at one and five minutes after birth; Ensure the baby is dried and kept warm; Cover the open area of the spinal cord with a moist, sterile dressing"
+  },
+  {
+    "id": "Nj2E8yt6et",
+    "source_file": "Review _ Pocket Prep26.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=Nj2E8yt6et&quizId=qNEdnMGyBU&type=All",
+    "type": "mc",
+    "category": "Cardiology & Resuscitation",
+    "stem": "When a patient has an ischemic stroke , within what time frame from symptom onset does tissue plasminogen activator (tPA) administration provide the strongest evidence for reversing symptoms?",
+    "explanation": "Correct answer: Within the first three hours Tissue plasminogen activator (tPA) is a clot-dissolving drug used to treat ischemic stroke by restoring blood flow to the affected area of the brain. Administering tPA within the first three hours of symptom onset offers the strongest evidence for reducing disability and reversing neurological deficits . The EMT's role in this process is critical because the time window begins from the moment symptoms start, not from hospital arrival. Rapid recognition, advanced notification , and transport directly determine whether the patient reaches definitive care in time. Some selected patients may be eligible for tPA up to 4.5 hours after symptom onset based on specific clinical criteria evaluated at the hospital. However, the three-hour window represents the standard threshold with the strongest evidence for benefit and the most favorable risk profile. Administering tPA within one to two hours would be ideal if achievable, but the established treatment threshold is three hours. Delaying tPA until within one to two hours is not a distinct clinical target, and candidates should not be misled into thinking the window is shorter than three hours. A four- to five-hour window is close to the extended 4.5-hour threshold available for select patients, but does not represent the standard evidence-based guideline. The primary window of three hours applies to the broadest eligible population. A six-hour window applies to mechanical thrombectomy , a procedure in which the clot is physically removed from a large cerebral artery . tPA, a drug therapy, has a narrower window than mechanical intervention, and the two should not be confused.",
+    "reference": "Emergency Care, 14th Edition (ISBN 978-0136681168) . Pg 643. Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 734, 756, 760.",
+    "keywords": [
+      "advanced notification",
+      "definitive care",
+      "ischemic stroke",
+      "large cerebral artery",
+      "mechanical thrombectomy",
+      "neurological deficits",
+      "symptom onset"
+    ],
+    "choices": [
+      {
+        "text": "Within the first one to two hours",
+        "correct": false,
+        "selected": false
+      },
+      {
+        "text": "Within the first six hours",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "Within the first three hours",
+        "correct": true,
+        "selected": false
+      },
+      {
+        "text": "Within the first four to five hours",
+        "correct": false,
+        "selected": false
+      }
+    ],
+    "matrix": null,
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "knowledge_gap",
+    "tags": [],
+    "notes": "",
+    "artifact": {
+      "front": "tPA window with the strongest evidence for ischemic stroke?",
+      "back": "Within 3 hours of symptom onset."
+    },
+    "correct_summary": "Within the first three hours"
+  },
+  {
+    "id": "ZZv2J5eoG8",
+    "source_file": "Review _ Pocket Prep27.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=ZZv2J5eoG8&quizId=qNEdnMGyBU&type=All",
+    "type": "matrix",
+    "category": "Secondary Assessment",
+    "stem": "You are conducting a secondary assessment on a 58-year-old male with chest pain. Classify each of the following interview questions as belonging to the OPQRST history or the SAMPLE history. Select one answer per row.",
+    "explanation": "The OPQRST mnemonic is used to characterize the present illness. It captures the qualities of the chief complaint itself. SAMPLE is used to gather background medical history. Both tools are used together during secondary assessment of a medical patient, but each captures a distinct category of information. \"Does anything make the chest pain better or worse?\" is part of OPQRST . Specifically, the Provocation/Palliation component, which explores what triggers, worsens, or relieves the chief complaint . \"What medications do you currently take?\" belongs to SAMPLE . Specifically, the Medications component documents the patient's current prescriptions, over-the-counter drugs, and supplements. \"On a scale of 0 to 10, how would you rate your pain right now?\" belongs to OPQRST . Specifically, the Severity component, which quantifies the intensity of the chief complaint and establishes a baseline for comparison during reassessment . \"Have you ever had this type of chest pain before?\" belongs to SAMPLE . Specifically, the Pertinent Past History component, which identifies prior similar episodes, relevant diagnoses, surgeries, or hospitalizations.",
+    "reference": "Emergency Care, 14th Edition (ISBN 978-0136681168) . Pg 372. Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 349-352.",
+    "keywords": [
+      "Medications",
+      "OPQRST",
+      "Pertinent Past History",
+      "Provocation/Palliation",
+      "SAMPLE",
+      "Severity",
+      "chief complaint",
+      "medications",
+      "reassessment",
+      "secondary assessment"
+    ],
+    "choices": [],
+    "matrix": {
+      "columns": [
+        "OPQRST",
+        "SAMPLE"
+      ],
+      "rows": [
+        {
+          "label": "\"Does anything make the chest pain better or worse?\"",
+          "selected": "OPQRST",
+          "got_correct": true,
+          "correct": "OPQRST"
+        },
+        {
+          "label": "\"What medications do you currently take?\"",
+          "selected": "SAMPLE",
+          "got_correct": true,
+          "correct": "SAMPLE"
+        },
+        {
+          "label": "\"On a scale of 0 to 10, how would you rate your pain right now?\"",
+          "selected": "OPQRST",
+          "got_correct": true,
+          "correct": "OPQRST"
+        },
+        {
+          "label": "\"Have you ever had this type of chest pain before?\"",
+          "selected": "OPQRST",
+          "got_correct": false,
+          "correct": "SAMPLE"
+        }
+      ]
+    },
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "knowledge_gap",
+    "tags": [],
+    "notes": "",
+    "artifact": {
+      "front": "\"Have you ever had this type of pain before?\" — OPQRST or SAMPLE?",
+      "back": "SAMPLE (past/pertinent history). OPQRST covers the *current* episode (Onset, Provocation, Quality, Radiation, Severity, Time)."
+    },
+    "correct_summary": "\"Does anything make the chest pain better or worse?\" -> OPQRST; \"What medications do you currently take?\" -> SAMPLE; \"On a scale of 0 to 10, how would you rate your pain right now?\" -> OPQRST; \"Have you ever had this type of chest pain before?\" -> SAMPLE"
+  },
+  {
+    "id": "5FMA6WhODD",
+    "source_file": "Review _ Pocket Prep28.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=5FMA6WhODD&quizId=qNEdnMGyBU&type=All",
+    "type": "mpmc",
+    "category": "Secondary Assessment",
+    "stem": "You respond to a construction site where a 42-year-old male has been trapped under a section of collapsed wall for approximately five hours. He is alert and oriented, reporting severe pain and weakness in both lower extremities. The fire department is on scene and preparing to begin extrication .",
+    "explanation": "What is the most appropriate action for the EMT before the debris is removed? Request ALS and advise the fire department to delay removal until ALS arrives After four or more hours of compression, ischemic muscle tissue accumulates myoglobin , potassium, and other cellular toxins. When compression is suddenly relieved, these toxins flood the systemic circulation simultaneously, creating a risk of cardiac dysrhythmias and renal failure . The EMT must ensure ALS is present before removal because IV fluid resuscitation at the moment of release is the primary intervention for preventing life-threatening complications. Assisting with immediate removal prioritizes speed of extrication over patient safety. Removing the object before ALS arrives prevents IV fluid resuscitation at the critical moment of toxin release. Tourniquets to both lower extremities are not part of the standard protocol for crush syndrome . Toxins are released from the entire ischemic muscle mass, and proximal tourniquets will not prevent systemic release once compression is removed. Performing a primary assessment is appropriate, but allowing extrication to proceed without ALS present exposes the patient to systemic toxin release without the resources to manage it. Assessment should occur simultaneously with the call for ALS , not as a reason to proceed. What do these findings most specifically indicate? Crush syndrome with release of myoglobin from ischemic muscle tissue Dark brown or tea-colored urine after prolonged crush injury is the hallmark sign of myoglobinuria . Myoglobin , released from damaged muscle cells, is being filtered through the kidneys, staining the urine a distinctive brown. Combined with hypotension and tachycardia , this presentation confirms crush syndrome and signals impending renal injury. The EMT should initiate rapid transport and communicate these findings clearly during ALS handoff. Internal hemorrhage can produce hypotension and tachycardia , but will not cause dark brown urine. Hemorrhage into the urinary tract would produce red or pink-tinged urine, not the brown discoloration associated with myoglobin . Severe dehydration can cause concentrated, dark-yellow urine but does not produce the distinctly brown discoloration of myoglobinuria . Dehydration alone also does not explain the sudden onset of cardiovascular compromise immediately following release. Urinary tract injury is plausible given the mechanism , but would produce red or pink-tinged urine rather than the dark brown appearance characteristic of myoglobin . It also would not account for the systemic cardiovascular compromise seen here.",
+    "reference": "Emergency Care, 14th Edition (ISBN 978-0136681168) . Pg 829. Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 960.",
+    "keywords": [
+      "ALS",
+      "Crush syndrome",
+      "IV fluid resuscitation",
+      "Internal hemorrhage",
+      "Myoglobin",
+      "Tourniquets",
+      "Urinary tract injury",
+      "cardiac dysrhythmias",
+      "crush syndrome",
+      "extrication",
+      "hypotension",
+      "ischemic",
+      "ischemic muscle tissue",
+      "mechanism",
+      "myoglobin",
+      "myoglobinuria",
+      "primary assessment",
+      "rapid transport",
+      "renal failure",
+      "systemic circulation",
+      "tachycardia",
+      "tourniquets"
+    ],
+    "choices": [],
+    "matrix": null,
+    "mpmc": [
+      {
+        "part": "What is the most appropriate action for the EMT before the debris is removed?",
+        "selected": "Perform a primary assessment and allow extrication to proceed.",
+        "got_correct": false
+      },
+      {
+        "part": "After the debris is removed, the patient develops hypotension and a rapid, weak pulse. You observe dark brown urine in a collection device. What do these findings most specifically indicate?",
+        "selected": "Crush syndrome with release of myoglobin from ischemic muscle tissue",
+        "got_correct": false
+      }
+    ],
+    "build_list": null,
+    "status": "triaged",
+    "label": "logic_priority",
+    "tags": [],
+    "notes": "",
+    "artifact": {
+      "situation": "Patient compressed for hours; extrication imminent.",
+      "principle": "Prolonged crush (≥4 hr) → get ALS on scene *before* the debris is removed.",
+      "why": "Sudden release floods the circulation with myoglobin/potassium (crush syndrome → dysrhythmias, renal failure). IV fluids at the moment of release are the key intervention, so ALS must be present first."
+    },
+    "correct_summary": "What is the most appropriate action for the EMT before the debris is removed? | After the debris is removed, the patient develops hypotension and a rapid, weak pulse. You observe dark brown urine in a collection device. What do these findings most specifically indicate?"
+  },
+  {
+    "id": "NBEnIHs1xT",
+    "source_file": "Review _ Pocket Prep29.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=NBEnIHs1xT&quizId=qNEdnMGyBU&type=All",
+    "type": "mc",
+    "category": "Cardiology & Resuscitation",
+    "stem": "You are off duty at a coffee shop when you find an unresponsive person on the floor. The patient has a wearable cardioverter defibrillator (WCD). The device is not broadcasting any alert or voice prompt . The patient is pulseless and apneic . What is the most appropriate action?",
+    "explanation": "Correct answer: Begin CPR immediately A wearable cardioverter defibrillator detects life-threatening dysrhythmias and delivers treatment shocks automatically. CPR can and should be performed while the patient is wearing the device, as long as the device is not actively broadcasting a voice prompt instructing bystanders not to interfere. In this scenario, no such prompt is present, meaning the device is either monitoring without active treatment or has already completed its treatment cycle. A pulseless , apneic patient requires immediate CPR regardless of the presence of a WCD. Waiting for the device to deliver a shock before beginning CPR is incorrect. If no voice prompt is being broadcast, there is no indication that the device is preparing to treat. Even if a shock is imminent, CPR should resume as soon as the device finishes, following the device's instructions. Removing the WCD before beginning any care would delay critical intervention. If removal becomes necessary to apply an external AED , the battery should be disconnected first , then the garment removed, but removal is not required before initiating CPR. Avoiding contact with the patient while awaiting EMS is never appropriate when a patient is in cardiac arrest . Rescuers are not at meaningful risk from a WCD shock and must not delay CPR out of concern for device activation.",
+    "reference": "Emergency Care, 14th Edition (ISBN 978-0136681168) . Pg 1121-1122. Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 719-720, 1314.",
+    "keywords": [
+      "EMS",
+      "apneic",
+      "battery should be disconnected first",
+      "cardiac arrest",
+      "external AED",
+      "life-threatening dysrhythmias",
+      "pulseless",
+      "treatment shocks",
+      "voice prompt"
+    ],
+    "choices": [
+      {
+        "text": "Avoid touching the patient until EMS arrives in case the device activates",
+        "correct": false,
+        "selected": false
+      },
+      {
+        "text": "Begin CPR immediately",
+        "correct": true,
+        "selected": false
+      },
+      {
+        "text": "Remove the WCD before beginning any care",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "Wait for the device to deliver a shock before beginning CPR",
+        "correct": false,
+        "selected": false
+      }
+    ],
+    "matrix": null,
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "logic_priority",
+    "tags": [],
+    "notes": "",
+    "artifact": {
+      "situation": "Unresponsive person with a wearable cardioverter-defibrillator (WCD), no pulse/breathing, device silent.",
+      "principle": "Pulseless & apneic → start CPR immediately; don't let a wearable device delay you.",
+      "why": "Compressions are the priority in arrest; you can do CPR over/around a WCD. Don't wait for a shock or stop to remove the device."
+    },
+    "correct_summary": "Begin CPR immediately"
+  },
+  {
+    "id": "Mn4qTBCEVP",
+    "source_file": "Review _ Pocket Prep30.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=Mn4qTBCEVP&quizId=qNEdnMGyBU&type=All",
+    "type": "mc",
+    "category": "Operations",
+    "stem": "You are treating a 61-year-old male with crushing chest pain and diaphoresis . Your partner asks whether you need to call medical control before administering aspirin . As a reminder, your agency has protocols authorizing the administration of aspirin to patients with suspected cardiac chest pain without prior physician contact . What do these written protocols represent, and who authorized them?",
+    "explanation": "Correct answer: Offline medical direction, established by the medical director Offline medical direction refers to the written protocols and standing orders that govern EMT practice without requiring real-time physician contact . The medical director, a physician who assumes ultimate responsibility for the medical oversight of an EMS system, develops these protocols and authorizes EMTs to perform specific interventions under specific circumstances. When a valid standing order exists, the EMT may act without calling for permission. Online medical direction is real-time guidance provided by a physician, typically via radio or phone, during an active patient encounter. It is used when a situation falls outside existing protocols or when the EMT needs guidance beyond what standing orders cover, not when a written protocol already authorizes the intervention. The state EMS director oversees EMS systems at the administrative and regulatory level but does not develop local clinical protocols or issue standing orders for individual agencies. EMS supervisors provide operational and administrative oversight. They do not have the authority to authorize clinical interventions or establish the medical protocols that govern patient care.",
+    "reference": "Emergency Care, 14th Edition (ISBN 978-0136681168) . Pg 3, 5, 14. Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 11, 16, 76.",
+    "keywords": [
+      "EMS supervisors",
+      "EMT practice",
+      "Online medical direction",
+      "aspirin",
+      "crushing chest pain",
+      "diaphoresis",
+      "medical control",
+      "physician contact",
+      "protocols",
+      "standing orders",
+      "state EMS director",
+      "suspected cardiac chest pain",
+      "written protocols"
+    ],
+    "choices": [
+      {
+        "text": "Operational policy established by the EMS supervisor",
+        "correct": false,
+        "selected": false
+      },
+      {
+        "text": "Online medical direction, authorized by the medical control physician",
+        "correct": false,
+        "selected": false
+      },
+      {
+        "text": "Standing guidance issued by the state EMS director",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "Offline medical direction, established by the medical director",
+        "correct": true,
+        "selected": false
+      }
+    ],
+    "matrix": null,
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "knowledge_gap",
+    "tags": [],
+    "notes": "",
+    "artifact": {
+      "front": "Protocols letting you give aspirin without contacting a physician = what kind of medical direction, and whose authority?",
+      "back": "Offline (indirect) medical direction, established by the agency's medical director. Online = real-time physician contact."
+    },
+    "correct_summary": "Offline medical direction, established by the medical director"
+  },
+  {
+    "id": "Qs5lHSfdfE",
+    "source_file": "Review _ Pocket Prep31.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=Qs5lHSfdfE&quizId=qNEdnMGyBU&type=All",
+    "type": "matrix",
+    "category": "Primary Assessment",
+    "stem": "Recognizing the cause of an airway obstruction guides the EMT's intervention during the primary assessment . Classify each of the following as either an intrinsic or extrinsic cause of airway obstruction . Select one answer per row.",
+    "explanation": "The tongue falling back in an unresponsive patient is the most common airway obstruction in prehospital care and is an intrinsic cause . Intrinsic causes of airway obstruction originate within the body, arising from physiological responses or internal conditions. When muscle tone is lost due to decreased mental status , the tongue and attached epiglottis relax and fall back, covering the tracheal opening . This is corrected with positioning or manual airway maneuvers . Allergic reactions can cause rapid swelling of the airway tissues, including the tongue, soft palate, and supraglottic structures . This is an intrinsic cause because the swelling is generated by the body's own immune response to an allergen. Without rapid treatment, this swelling can progress to complete airway obstruction. Upper airway swelling . Respiratory infections can produce significant swelling in the pharynx, epiglottis , and surrounding structures. This is intrinsic because the swelling originates from the body's inflammatory response to infection, not from outside forces. Infections such as epiglottitis can cause rapidly progressing and life-threatening airway compromise. A foreign body , such as food or a small object , lodged in the upper airway is an extrinsic cause of obstruction. The material enters the body and creates a mechanical blockage that requires an airway-clearance technique , such as back blows and abdominal thrusts , to remove. Blunt trauma to the face that fractures the mandible is an extrinsic cause because the obstruction results from an external force. Bone fragments, soft tissue displacement, or an inability to maintain airway positioning can compromise the airway in these patients, requiring modified assessment and management techniques that account for potential spinal injury .",
+    "reference": "Emergency Care, 14th Edition (ISBN 978-0136681168) . Pg 206-207. Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 414-415.",
+    "keywords": [
+      "Blunt trauma",
+      "Upper airway swelling",
+      "abdominal thrusts",
+      "airway-clearance technique",
+      "back blows",
+      "decreased mental status",
+      "epiglottis",
+      "epiglottitis",
+      "extrinsic cause",
+      "extrinsic cause of airway obstruction",
+      "intrinsic cause",
+      "mandible",
+      "manual airway maneuvers",
+      "primary assessment",
+      "spinal injury",
+      "supraglottic structures",
+      "tracheal opening"
+    ],
+    "choices": [],
+    "matrix": {
+      "columns": [
+        "Extrinsic",
+        "Intrinsic"
+      ],
+      "rows": [
+        {
+          "label": "Tongue falling back and obstructing the airway in an unresponsive patient",
+          "selected": "Intrinsic",
+          "got_correct": true,
+          "correct": "Intrinsic"
+        },
+        {
+          "label": "Airway tissue swelling from an allergic reaction",
+          "selected": "Extrinsic",
+          "got_correct": false,
+          "correct": "Intrinsic"
+        },
+        {
+          "label": "Upper airway swelling caused by a respiratory infection",
+          "selected": "Intrinsic",
+          "got_correct": true,
+          "correct": "Intrinsic"
+        },
+        {
+          "label": "A piece of food lodged in the upper airway",
+          "selected": "Extrinsic",
+          "got_correct": true,
+          "correct": "Extrinsic"
+        },
+        {
+          "label": "Mandible fracture from blunt trauma to the face",
+          "selected": "Extrinsic",
+          "got_correct": true,
+          "correct": "Extrinsic"
+        }
+      ]
+    },
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "knowledge_gap",
+    "tags": [],
+    "notes": "",
+    "artifact": {
+      "front": "Airway swelling from an allergic reaction — intrinsic or extrinsic obstruction?",
+      "back": "Intrinsic (arises from the airway's own tissue — tongue, allergic/infectious swelling). Extrinsic = foreign body or external trauma (food bolus, mandible fracture)."
+    },
+    "correct_summary": "Tongue falling back and obstructing the airway in an unresponsive patient -> Intrinsic; Airway tissue swelling from an allergic reaction -> Intrinsic; Upper airway swelling caused by a respiratory infection -> Intrinsic; A piece of food lodged in the upper airway -> Extrinsic; Mandible fracture from blunt trauma to the face -> Extrinsic"
+  },
+  {
+    "id": "21DoA0jmFr",
+    "source_file": "Review _ Pocket Prep32.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=21DoA0jmFr&quizId=qNEdnMGyBU&type=All",
+    "type": "mcr",
+    "category": "Secondary Assessment",
+    "stem": "You are caring for a trauma patient whose condition is deteriorating despite initial interventions. You evaluate the perfusion triangle to determine which component is failing and causing inadequate tissue perfusion. Which three components of the perfusion triangle can fail and directly cause shock in this patient? Select the three answer options which are correct.",
+    "explanation": "The heart is the pump that generates cardiac output . If it cannot contract effectively or fill adequately, blood does not move forward with enough force to perfuse the tissues. This failure can produce cardiogenic shock , in which the circulation is inadequate despite adequate blood volume. Blood vessels are the containers that maintain vascular tone and systemic pressure. If vessel tone is lost, blood pools in the peripheral circulation, and effective circulating pressure falls. This mechanism produces distributive shock , such as may occur with neurogenic shock after spinal trauma. Blood is the circulating fluid that carries oxygen and maintains intravascular volume . In trauma, hemorrhage can reduce the amount of circulating blood available to fill the vascular system. When volume is too low to maintain preload and pressure, hypovolemic shock develops. The lungs oxygenate blood, so lung injury can worsen hypoxia and make shock more dangerous. However, the perfusion triangle focuses on the cardiovascular pump, container, and fluid needed to circulate blood. Gas exchange failure is a respiratory problem rather than one of the three core perfusion triangle components. The kidneys help regulate fluid balance, electrolytes, and blood pressure over time. They do not provide the immediate pump function, vessel tone, or circulating volume that defines the perfusion triangle . Kidney injury may develop after prolonged poor perfusion, but it is not among the components of the triangle being assessed. The nervous system helps regulate heart rate and blood vessel tone during compensation for shock. A spinal cord injury can cause neurogenic shock by interrupting sympathetic control , but the immediate perfusion triangle failure is loss of blood vessel tone. This makes the nervous system an important regulator rather than one of the three triangle components.",
+    "reference": "Emergency Care, 14th Edition (ISBN 978-0136681168) . Pg 788-790. Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 534-535.",
+    "keywords": [
+      "Gas exchange",
+      "cardiac output",
+      "cardiogenic shock",
+      "distributive shock",
+      "effective circulating pressure",
+      "hypovolemic shock",
+      "intravascular volume",
+      "neurogenic shock",
+      "perfusion triangle",
+      "preload",
+      "sympathetic control",
+      "vascular tone"
+    ],
+    "choices": [
+      {
+        "text": "Heart",
+        "correct": true,
+        "selected": true
+      },
+      {
+        "text": "Blood vessels",
+        "correct": true,
+        "selected": false
+      },
+      {
+        "text": "Nervous system",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "Blood",
+        "correct": true,
+        "selected": true
+      },
+      {
+        "text": "Lungs",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "Kidneys",
+        "correct": false,
+        "selected": true
+      }
+    ],
+    "matrix": null,
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "knowledge_gap",
+    "tags": [
+      "over-selection"
+    ],
+    "notes": "Over-selected (4 of 3). On 'select the N' items, count your selections before submitting.",
+    "artifact": {
+      "front": "Three components of the perfusion triangle that can fail and cause shock?",
+      "back": "Heart (pump), blood vessels (container), blood (volume). Not lungs, nervous system, or kidneys."
+    },
+    "correct_summary": "Heart; Blood vessels; Blood"
+  },
+  {
+    "id": "7Gp2PfdQEp",
+    "source_file": "Review _ Pocket Prep33.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=7Gp2PfdQEp&quizId=qNEdnMGyBU&type=All",
+    "type": "mc",
+    "category": "Obstetrics/Gynecology, Pediatrics, Special Populations",
+    "stem": "You arrive at a private residence where a 32-year-old patient has just delivered her baby. During transport, the mother becomes pale and reports feeling wet. You observe a large amount of blood beneath the sheet. The placenta has already been delivered. What is the most appropriate treatment to control the bleeding?",
+    "explanation": "Correct answer: Massage the uterus Postpartum hemorrhage is most commonly caused by failure of the uterus to contract effectively after delivery. Massaging the uterus stimulates the uterine muscle to contract, compressing the blood vessels that supplied the placenta and controlling the bleeding. To perform a uterine massage, feel for a grapefruit-sized object in the lower abdomen, as this is the uterus . Cup one hand just above the pubic bone and place the other at the top of the uterus , then gently massage the fundus in a circular motion with the upper hand while supporting with the lower. Warn the mother that this will be painful, but it is necessary to stop serious bleeding. Encouraging the mother to begin breastfeeding can also help stimulate uterine contraction . Applying direct pressure over the vaginal opening does not address the source of the hemorrhage, which originates within the uterus , not at the vaginal opening . The correct supportive action is to place a sanitary napkin over the vaginal opening to absorb blood and retain soaked pads to help hospital staff estimate blood loss. Firm external pressure does not control internal bleeding. Packing the vaginal opening with gauze is contraindicated . Nothing should be placed inside the vagina. Packing cannot stop uterine hemorrhage and risks introducing infection and masking ongoing blood loss. Placing a sanitary napkin at the opening, not inside, is the correct approach. Elevating the patient's legs is a reasonable intervention for hypotension and hypovolemic shock and may be appropriate as a supportive measure. However, it does not address the underlying cause of the hemorrhage. Without uterine massage to stimulate contraction, the source of bleeding remains uncontrolled.",
+    "reference": "Emergency Care, 14th Edition (ISBN 978-0136681168) . Pg 1079. Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 1281, 1291.",
+    "keywords": [
+      "Postpartum hemorrhage",
+      "contraindicated",
+      "fundus",
+      "hypotension",
+      "hypovolemic shock",
+      "placenta",
+      "pubic bone",
+      "sanitary napkin",
+      "uterine contraction",
+      "uterine muscle",
+      "uterus",
+      "vaginal opening"
+    ],
+    "choices": [
+      {
+        "text": "Elevate the patient's legs",
+        "correct": false,
+        "selected": false
+      },
+      {
+        "text": "Pack the vaginal opening with gauze pads",
+        "correct": false,
+        "selected": false
+      },
+      {
+        "text": "Massage the uterus",
+        "correct": true,
+        "selected": false
+      },
+      {
+        "text": "Apply direct pressure over the vaginal opening",
+        "correct": false,
+        "selected": true
+      }
+    ],
+    "matrix": null,
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "knowledge_gap",
+    "tags": [
+      "borderline"
+    ],
+    "notes": "",
+    "artifact": {
+      "front": "Postpartum hemorrhage after the placenta has delivered — first treatment to control bleeding?",
+      "back": "Massage the uterus (fundal massage). Don't pack the vagina; leg elevation / direct pressure aren't the primary fix."
+    },
+    "correct_summary": "Massage the uterus"
+  },
+  {
+    "id": "JV2JrPHm5P",
+    "source_file": "Review _ Pocket Prep34.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=JV2JrPHm5P&quizId=qNEdnMGyBU&type=All",
+    "type": "mcr",
+    "category": "Obstetrics/Gynecology, Pediatrics, Special Populations",
+    "stem": "You arrive on scene to find a 3-year-old male. Before approaching him, you use the Pediatric Assessment Triangle (PAT) to form a general impression of his condition. Which three elements make up the PAT? Select the three answer options which are correct.",
+    "explanation": "Appearance reflects the child's muscle tone, mental status, and interaction with the environment, providing insight into cerebral perfusion and central nervous system function. The TICLS mnemonic (Tone, Interactiveness, Consolability, Look or gaze, and Speech or cry) helps structure this assessment. An infant or child with an abnormal appearance may be limp, inconsolable, or unable to maintain eye contact. Work of breathing reflects the child's respiratory effort and includes observable signs such as retractions , nasal flaring , abnormal airway sounds ( stridor , grunting , wheezing ), and abnormal body positioning. Unlike respiratory rate, which requires physical assessment, these signs can be identified visually before touching the patient. Circulation to the skin reflects the adequacy of cardiac output , as evidenced by changes in skin color visible from a distance, including pallor , mottling , and cyanosis . When cardiac output falls, the body shunts blood away from the periphery, producing visible changes in skin color that indicate poor perfusion or shock . Capillary refill time is a circulation assessment finding that is evaluated during the hands-on portion of the primary assessment , not as part of the PAT. While it is a useful indicator of perfusion in pediatric patients, it is a sub-finding within the broader Circulation to Skin element rather than a separate PAT component. The AVPU scale is a separate neurological assessment tool used in conjunction with the PAT but not within it. AVPU (Alert, Voice, Pain, Unresponsive) is used to evaluate the level of consciousness during the hands-on primary assessment ; the PAT's Appearance element provides an initial global neurological impression before any physical contact. Active crying is a finding that informs both appearance and work of breathing. A strong, spontaneous cry suggests an alert, well-perfused child, while a weak or high-pitched cry may indicate illness. However, active crying is an observation that feeds into the PAT elements; it is not itself one of the three PAT components.",
+    "reference": "Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 343-344.",
+    "keywords": [
+      "AVPU scale",
+      "Capillary refill time",
+      "TICLS mnemonic",
+      "cardiac output",
+      "cerebral perfusion",
+      "cyanosis",
+      "general impression",
+      "grunting",
+      "level of consciousness",
+      "mottling",
+      "nasal flaring",
+      "pallor",
+      "perfusion",
+      "primary assessment",
+      "retractions",
+      "shock",
+      "stridor",
+      "wheezing"
+    ],
+    "choices": [
+      {
+        "text": "Appearance",
+        "correct": true,
+        "selected": true
+      },
+      {
+        "text": "Active crying",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "Circulation of the skin",
+        "correct": true,
+        "selected": false
+      },
+      {
+        "text": "Capillary refill time",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "AVPU Scale",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "Work of breathing",
+        "correct": true,
+        "selected": true
+      }
+    ],
+    "matrix": null,
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "knowledge_gap",
+    "tags": [
+      "over-selection"
+    ],
+    "notes": "Over-selected (5 of 3). On 'select the N' items, count your selections before submitting.",
+    "artifact": {
+      "front": "Three elements of the Pediatric Assessment Triangle (PAT)?",
+      "back": "Appearance, Work of breathing, Circulation to the skin. Not AVPU, cap refill, or crying."
+    },
+    "correct_summary": "Appearance; Circulation of the skin; Work of breathing"
+  },
+  {
+    "id": "Lh7sNaSH78",
+    "source_file": "Review _ Pocket Prep35.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=Lh7sNaSH78&quizId=qNEdnMGyBU&type=All",
+    "type": "mc",
+    "category": "Operations",
+    "stem": "What guidelines does the National Highway Traffic Safety Administration (NHTSA) provide to standardize skills and knowledge for Emergency Medical Services (EMS)?",
+    "explanation": "Correct answer: Guidelines for EMS education standards The NHTSA Technical Assistance Program established a set of standards for EMS systems that includes the National EMS Education Standards . Almost every state uses these standards as the foundation for EMS training and curricula. NHTSA became the federal administrative source for EMS education guidance following legislation in the 1960s that recognized serious deficiencies in prehospital care across the United States. The standards specify the skills and knowledge needed to practice at each certification level, but allow states to set their own specific training and licensure requirements. Defensive driving is taught through an Emergency Vehicle Operations Course (EVOC), a separate training program not mandated by NHTSA in its EMS education standards framework. While NHTSA addresses vehicle safety in other transportation contexts, EVOC is managed independently of the EMS education standards program. In most states, individual EMT certification falls under the National Registry of Emergency Medical Technicians (NREMT), which was established in 1970 to set professional certification standards for EMS providers. However, states set individual licensure requirements that may include obtaining the National Registry credential, but this is not the case in every state. NHTSA sets the educational framework; the NREMT administers the certification examinations that verify providers meet those standards. These are two distinct organizations with separate functions. Ambulance vehicle design and equipment specifications are governed by separate standards, including state regulations and industry organizations. NHTSA's role in EMS is limited to education and system standards, not the physical design or equipment requirements of emergency vehicles used in EMS operations.",
+    "reference": "Emergency Care, 14th Edition (ISBN 978-0136681168) . Pg 4, 12. Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 21-22.",
+    "keywords": [
+      "NHTSA Technical Assistance Program",
+      "National EMS Education Standards",
+      "certification",
+      "licensure",
+      "prehospital care"
+    ],
+    "choices": [
+      {
+        "text": "National certification and licensure requirements for individual EMT providers",
+        "correct": false,
+        "selected": false
+      },
+      {
+        "text": "Guidelines for EMS education standards",
+        "correct": true,
+        "selected": false
+      },
+      {
+        "text": "Guidelines for defensive driving for EMS personnel",
+        "correct": false,
+        "selected": false
+      },
+      {
+        "text": "Standards for ambulance vehicle design and equipment specifications",
+        "correct": false,
+        "selected": true
+      }
+    ],
+    "matrix": null,
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "knowledge_gap",
+    "tags": [],
+    "notes": "",
+    "artifact": {
+      "front": "What does NHTSA provide to standardize EMS skills/knowledge?",
+      "back": "The National EMS Education Standards (guidelines for EMS education). Not licensure, vehicle specs, or driving rules."
+    },
+    "correct_summary": "Guidelines for EMS education standards"
+  },
+  {
+    "id": "pTO6viX7hp",
+    "source_file": "Review _ Pocket Prep36.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=pTO6viX7hp&quizId=qNEdnMGyBU&type=All",
+    "type": "mcr",
+    "category": "Airway, Respiration & Ventilation",
+    "stem": "An EMT is caring for a patient in severe respiratory distress who requires the highest achievable supplemental oxygen concentration. Which oxygen delivery devices can deliver up to approximately 95% oxygen when used correctly? Select the two answer options which are correct.",
+    "explanation": "A nonrebreather mask at 10 to 15 liters per minute can deliver a very high oxygen concentration, often approaching 90% to 95%, when the mask seal is adequate and the reservoir bag stays inflated. The reservoir stores oxygen between breaths, and one-way valves limit mixing with exhaled air and room air . This makes it an appropriate passive oxygen device for a spontaneously breathing patient who needs a high fraction of inspired oxygen (FiO 2 ). The EMT should ensure the reservoir bag does not collapse during inhalation because that indicates insufficient oxygen flow . A bag valve mask device with an attached oxygen reservoir and oxygen flow at 15 liters per minute can deliver the highest oxygen concentration commonly available in basic airway care , often approaching 95% or higher with a good mask seal . The reservoir and high oxygen flow limit room air dilution during ventilation. It is especially appropriate when the patient has inadequate breathing or needs positive pressure ventilation . Proper technique matters because leaks around the mask or poor ventilation reduce the delivered FiO 2 . A mouth-to-mask device with supplemental oxygen can increase oxygen delivery compared with rescue breathing alone, but it generally delivers only a moderate concentration of oxygen. It does not have the same reservoir system or tight ventilation setup as a bag valve mask device with oxygen attached. This device may be useful when other equipment is unavailable, but it is not the best choice when the goal is the highest achievable oxygen concentration. A Venturi mask is designed to deliver a precise, controlled oxygen concentration by entraining room air into the oxygen flow . Its typical delivery range is about 24% to 50%, depending on the adapter and flow setting . This device is useful when a specific oxygen concentration is needed, but its design intentionally limits FiO 2 rather than maximizing it. A nasal cannula at 6 liters per minute delivers approximately 44% oxygen under typical conditions. It is a low-flow device, so the patient still inhales a substantial amount of room air with each breath. It is appropriate for mild to moderate oxygen needs but cannot deliver the high oxygen concentration required in this scenario.",
+    "reference": "Emergency Care, 14th Edition (ISBN 978-0136681168) . Pg 275-276. Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 443, 448.",
+    "keywords": [
+      "Venturi mask",
+      "basic airway care",
+      "entraining room air",
+      "exhaled air",
+      "flow setting",
+      "fraction of inspired oxygen",
+      "inadequate breathing",
+      "inhalation",
+      "mask seal",
+      "mouth-to-mask device",
+      "nasal cannula",
+      "one-way valves",
+      "oxygen delivery devices",
+      "oxygen flow",
+      "passive oxygen device",
+      "positive pressure ventilation",
+      "rescue breathing",
+      "reservoir bag",
+      "room air",
+      "severe respiratory distress",
+      "spontaneously breathing patient",
+      "supplemental oxygen"
+    ],
+    "choices": [
+      {
+        "text": "Venturi mask connected to supplemental oxygen",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "Mouth-to-mask device with supplemental oxygen attached",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "Nasal cannula at 6 liters per minute",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "Non-rebreather mask connected to supplemental oxygen at 10 to 15 liters per minute",
+        "correct": true,
+        "selected": false
+      },
+      {
+        "text": "Bag valve mask device with an oxygen reservoir connected to supplemental oxygen at 15 liters per minute",
+        "correct": true,
+        "selected": true
+      }
+    ],
+    "matrix": null,
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "knowledge_gap",
+    "tags": [
+      "over-selection"
+    ],
+    "notes": "Over-selected (4 of 2). On 'select the N' items, count your selections before submitting.",
+    "artifact": {
+      "front": "Which O2 devices deliver up to ~95%?",
+      "back": "Non-rebreather mask at 10–15 L/min and BVM with reservoir at 15 L/min. Nasal cannula, Venturi, and mouth-to-mask deliver much less."
+    },
+    "correct_summary": "Non-rebreather mask connected to supplemental oxygen at 10 to 15 liters per minute; Bag valve mask device with an oxygen reservoir connected to supplemental oxygen at 15 liters per minute"
+  },
+  {
+    "id": "N33jghsC84",
+    "source_file": "Review _ Pocket Prep37.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=N33jghsC84&quizId=qNEdnMGyBU&type=All",
+    "type": "mc",
+    "category": "Airway, Respiration & Ventilation",
+    "stem": "You are called to a residential living facility where you find an 80-year-old female patient who is pulseless and apneic . Staff is performing chest compressions while you manage her airway. Before inserting an oropharyngeal airway (OPA), you notice the patient has dentures that are firmly intact. How should you proceed?",
+    "explanation": "Correct answer: Leave the dentures in place and insert the OPA When dentures are firmly intact and not obstructing the airway , they should be left in place. Intact dentures maintain the natural facial contour, which supports a better mask seal during ventilation . Removing firmly fitting dentures is unnecessary, wastes time in a time-critical cardiac arrest situation, and can actually worsen mask seal by eliminating the structural support the dentures provide. Removing the dentures is appropriate only when they are loose or directly obstructing the airway . Firmly intact dentures do not require removal prior to OPA insertion and should be left in place to support effective ventilation . Ongoing chest compressions do not change the management of firmly intact dentures . The scenario specifically states that the dentures are firmly intact, which means they are not at risk of becoming a loose obstruction. Preemptive removal of secure dentures disrupts care without providing any benefit. An oropharyngeal airway is the preferred adjunct for an unconscious patient without a gag reflex . This patient is pulseless and apneic , which indicates she has no gag reflex . There is no clinical reason to substitute an NPA , which is indicated for patients with an intact or potentially intact gag reflex .",
+    "reference": "Emergency Care, 14th Edition (ISBN 978-0136681168) . Pg 201, 234. Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 434, 464, 480. BLS Provider Manual, 2025 (ISBN 978-1684723102), Pg 27.",
+    "keywords": [
+      "NPA",
+      "apneic",
+      "cardiac arrest",
+      "chest compressions",
+      "dentures",
+      "gag reflex",
+      "mask seal",
+      "obstructing the airway",
+      "pulseless",
+      "ventilation"
+    ],
+    "choices": [
+      {
+        "text": "Attempt to remove the dentures in case they become dislodged during chest compressions",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "Leave the dentures in place and insert the OPA",
+        "correct": true,
+        "selected": false
+      },
+      {
+        "text": "Use a nasopharyngeal airway instead of an oropharyngeal airway",
+        "correct": false,
+        "selected": false
+      },
+      {
+        "text": "Remove the dentures before inserting the OPA",
+        "correct": false,
+        "selected": false
+      }
+    ],
+    "matrix": null,
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "knowledge_gap",
+    "tags": [
+      "borderline"
+    ],
+    "notes": "",
+    "artifact": {
+      "front": "Arrest patient with firmly intact dentures — OPA insertion?",
+      "back": "Leave well-fitting dentures in place and insert the OPA (they help maintain a mask seal). Remove only if loose / dislodging."
+    },
+    "correct_summary": "Leave the dentures in place and insert the OPA"
+  },
+  {
+    "id": "8uBScIxCKR",
+    "source_file": "Review _ Pocket Prep38.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=8uBScIxCKR&quizId=qNEdnMGyBU&type=All",
+    "type": "mc",
+    "category": "Operations",
+    "stem": "After starting CPR on a patient, you must continue until one of four specific events occurs. The mnemonic STOP identifies these four events. What does the T in STOP represent?",
+    "explanation": "Correct answer: Transferred — care is transferred to a provider of equal or higher training The T in STOP stands for Transferred. CPR must continue until another qualified provider, such as an ALS team or hospital staff, physically assumes responsibility for the patient and continues care. Transfer of care is a deliberate handoff — it is not automatic based on location. The full STOP mnemonic is: S (the patient starts breathing and has a pulse ), T (care is transferred to another provider), O (you are out of strength and physically unable to continue), and P (a physician present or on the phone directs you to stop). Being physically transported to the hospital does not stop the obligation to continue CPR . Care must be actively transferred to a receiving provider of equal or higher training. Until that handoff occurs, CPR continues regardless of location, including in the ambulance bay or at the hospital entrance. There is no time-based criterion in the STOP mnemonic . The obligation to continue CPR is not governed by elapsed minutes. The O ( Out of strength ) addresses physical inability to perform compressions , not a time limit. Decisions about termination of resuscitation based on time are made through physician-directed protocols , not through the basic STOP framework. Medical direction ordering you to stop is covered by the P in STOP. The physician criterion applies when a physician is physically present or providing real-time online direction and specifically instructs you to cease resuscitation . This is a distinct event from the transfer of care and belongs under a different letter.",
+    "reference": "Emergency Care, 14th Edition (ISBN 978-0136681168) . Pg 612. Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 595-596.",
+    "keywords": [
+      "ALS team",
+      "CPR",
+      "Medical direction",
+      "Out of strength",
+      "STOP mnemonic",
+      "cease resuscitation",
+      "compressions",
+      "online direction",
+      "out of strength",
+      "physician-directed protocols",
+      "pulse",
+      "termination of resuscitation"
+    ],
+    "choices": [
+      {
+        "text": "Terminated — resuscitation is terminated after 30 minutes of effort",
+        "correct": false,
+        "selected": false
+      },
+      {
+        "text": "Terminated — resuscitation is terminated by medical direction via radio or phone",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "Transported — the patient is physically transported to the receiving hospital",
+        "correct": false,
+        "selected": false
+      },
+      {
+        "text": "Transferred — care is transferred to a provider of equal or higher training",
+        "correct": true,
+        "selected": false
+      }
+    ],
+    "matrix": null,
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "knowledge_gap",
+    "tags": [],
+    "notes": "",
+    "artifact": {
+      "front": "In the STOP mnemonic for stopping CPR, what does the T stand for?",
+      "back": "Transferred — care handed to a provider of equal or higher training. (Distractors that start with \"Terminated\" are designed to trap you.)"
+    },
+    "correct_summary": "Transferred — care is transferred to a provider of equal or higher training"
+  },
+  {
+    "id": "rofqoFOvXN",
+    "source_file": "Review _ Pocket Prep39.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=rofqoFOvXN&quizId=qNEdnMGyBU&type=All",
+    "type": "mc",
+    "category": "Obstetrics/Gynecology, Pediatrics, Special Populations",
+    "stem": "You are off duty and alone, caring for a 1-year-old child, and a phone is not immediately available. You find the child unresponsive , pulseless , and apneic after a nap. What should you do first?",
+    "explanation": "Correct answer: Start chest compressions Once a child is confirmed unresponsive , pulseless , and apneic , the priority is to begin cardiopulmonary resuscitation (CPR) with chest compressions. In an unwitnessed pediatric arrest with a lone rescuer and no phone immediately available, provide about 2 minutes of CPR before leaving to activate 911 . Pediatric cardiac arrest is often caused by respiratory failure , so early CPR supports both circulation and oxygen delivery. Calling 911 is urgent, but leaving immediately when no phone is available delays the first CPR cycles. In this situation, the child needs immediate circulation support before the rescuer briefly leaves to activate the emergency response. Opening the airway is part of providing rescue breaths during CPR, but it is not the first action after pulselessness is confirmed. Starting with airway positioning would delay chest compressions, which are needed to circulate oxygenated blood. Assessing responsiveness occurs before checking breathing and pulse. Because the child has already been found unresponsive , pulseless , and apneic , repeating the responsiveness check wastes time that should be used to start CPR.",
+    "reference": "Emergency Care, 14th Edition (ISBN 978-0136681168) . Pg 587, 593. BLS Provider Manual, 2025 (ISBN 978-1684723102), Pg 55-57.",
+    "keywords": [
+      "Pediatric cardiac arrest",
+      "activate 911",
+      "airway",
+      "apneic",
+      "lone rescuer",
+      "pulseless",
+      "rescue breaths",
+      "respiratory failure",
+      "unresponsive",
+      "unwitnessed pediatric arrest"
+    ],
+    "choices": [
+      {
+        "text": "Tap the soles to assess responsiveness",
+        "correct": false,
+        "selected": false
+      },
+      {
+        "text": "Call 911",
+        "correct": false,
+        "selected": false
+      },
+      {
+        "text": "Start chest compressions",
+        "correct": true,
+        "selected": false
+      },
+      {
+        "text": "Open the airway with head-tilt, chin-lift",
+        "correct": false,
+        "selected": true
+      }
+    ],
+    "matrix": null,
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "logic_priority",
+    "tags": [],
+    "notes": "",
+    "artifact": {
+      "situation": "Found a child/infant in arrest, alone, no phone immediately available.",
+      "principle": "Unresponsive, pulseless, apneic → start chest compressions FIRST (C-A-B).",
+      "why": "Current BLS sequence is Compressions → Airway → Breathing; compressions restore circulation fastest. Alone with no phone: give a short cycle of CPR before leaving to call."
+    },
+    "correct_summary": "Start chest compressions"
+  },
+  {
+    "id": "SHoowJtIOJ",
+    "source_file": "Review _ Pocket Prep40.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=SHoowJtIOJ&quizId=qNEdnMGyBU&type=All",
+    "type": "mc",
+    "category": "Cardiology & Resuscitation",
+    "stem": "A patient can experience chest pain with both angina pectoris and acute myocardial infarction (AMI), but the underlying cause differs. What specifically causes the chest pain in a patient having an AMI?",
+    "explanation": "Correct answer: Death of cells in the heart muscle In an AMI, a blocked coronary artery causes prolonged and irreversible loss of blood flow to a region of the myocardium . When cardiac cells are deprived of oxygen long enough, they begin to die. This process of cell death, called infarction , is what distinguishes AMI from angina and is the direct source of the severe, unrelenting chest pain associated with a heart attack. Inflammation of the coronary artery wall contributes to the development of atherosclerotic plaques over time, which can eventually rupture and trigger a clot. However, arterial wall inflammation itself is not the cause of AMI chest pain. The pain results from dying myocardial cells, not from the inflammatory process in the vessel wall. Lack of oxygen to the heart muscle causes angina pectoris , not AMI. In angina, oxygen deprivation is temporary, and the affected cells do not die. When blood flow is restored, symptoms resolve. The reversible nature of ischemia in angina distinguishes it from the permanent cell death of AMI. Arterial spasm is the mechanism behind vasospastic (Prinzmetal's) angina , in which a coronary artery temporarily constricts, reducing blood flow. Like classic angina, this form is transient and does not cause permanent cell death. Arterial spasm is a cause of anginal symptoms, not of AMI.",
+    "reference": "Emergency Care, 14th Edition (ISBN 978-0136681168) . Pg 556, 558. Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 698-700.",
+    "keywords": [
+      "Arterial spasm",
+      "angina pectoris",
+      "atherosclerotic plaques",
+      "blocked coronary artery",
+      "coronary artery",
+      "infarction",
+      "ischemia",
+      "myocardium",
+      "vasospastic (Prinzmetal's) angina"
+    ],
+    "choices": [
+      {
+        "text": "Arterial spasm reducing coronary blood flow",
+        "correct": false,
+        "selected": false
+      },
+      {
+        "text": "Lack of oxygen to the heart muscle",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "Inflammation of the coronary artery wall",
+        "correct": false,
+        "selected": false
+      },
+      {
+        "text": "Death of cells in the heart muscle",
+        "correct": true,
+        "selected": false
+      }
+    ],
+    "matrix": null,
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "knowledge_gap",
+    "tags": [],
+    "notes": "",
+    "artifact": {
+      "front": "What specifically causes the chest pain in AMI (vs angina)?",
+      "back": "Death of heart-muscle cells (necrosis/infarction). Angina pain = reversible ischemia (lack of O2) without cell death."
+    },
+    "correct_summary": "Death of cells in the heart muscle"
+  },
+  {
+    "id": "OquhbscOEz",
+    "source_file": "Review _ Pocket Prep41.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=OquhbscOEz&quizId=qNEdnMGyBU&type=All",
+    "type": "mc",
+    "category": "Primary Assessment",
+    "stem": "You respond to a private residence for a 54-year-old male with severe abdominal pain. He reports a history of gallstones and pancreatitis. During your secondary assessment , he reports the pain is at its worst in one specific area. If the patient is experiencing acute pancreatitis, where would you expect to find the greatest tenderness on palpation?",
+    "explanation": "Correct answer: The epigastric area The pancreas is located in the retroperitoneal space behind the stomach, and pancreatitis produces pain primarily in the epigastric area , which is located in the upper central portion of the abdomen just below the xiphoid process . Because of the pancreas's deep retroperitoneal position, the pain often radiates to the back and sometimes to the shoulders. Pancreatitis is a serious condition that, in advanced cases, can present with signs of shock , and it is commonly associated with chronic alcohol use as well as gallstones. The right upper quadrant is the most common site of gallstone-related pain, specifically cholecystitis . Since this patient has a history of both gallstones and pancreatitis, distinguishing the source of pain by location is clinically meaningful. RUQ tenderness points toward gallbladder disease, while epigastric tenderness is more consistent with pancreatic involvement. The right lower quadrant is the location associated with appendicitis, which typically begins with periumbilical pain that migrates to the RLQ. This patient's history and the upper abdominal nature of pancreatitis are inconsistent with RLQ tenderness as the primary finding. The left lower quadrant is most commonly associated with conditions such as diverticulitis or left-sided bowel pathology. Neither the pancreas nor the gallbladder occupies the LLQ, making this an unlikely site for pancreatitis-related tenderness.",
+    "reference": "Emergency Care, 14th Edition (ISBN 978-0136681168) . Pg 731-732. Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 208, 768-769.",
+    "keywords": [
+      "cholecystitis",
+      "diverticulitis",
+      "epigastric area",
+      "left lower quadrant",
+      "periumbilical pain",
+      "retroperitoneal space",
+      "right lower quadrant",
+      "right upper quadrant",
+      "secondary assessment",
+      "signs of shock",
+      "xiphoid process"
+    ],
+    "choices": [
+      {
+        "text": "The epigastric area",
+        "correct": true,
+        "selected": false
+      },
+      {
+        "text": "The right lower quadrant",
+        "correct": false,
+        "selected": false
+      },
+      {
+        "text": "The right upper quadrant",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "The left lower quadrant",
+        "correct": false,
+        "selected": false
+      }
+    ],
+    "matrix": null,
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "knowledge_gap",
+    "tags": [],
+    "notes": "",
+    "artifact": {
+      "front": "Acute pancreatitis — where is tenderness greatest?",
+      "back": "Epigastric area (often radiating to the back). Not RUQ (gallbladder/liver) or the lower quadrants."
+    },
+    "correct_summary": "The epigastric area"
+  },
+  {
+    "id": "r930020yAR",
+    "source_file": "Review _ Pocket Prep42.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=r930020yAR&quizId=qNEdnMGyBU&type=All",
+    "type": "mc",
+    "category": "Airway, Respiration & Ventilation",
+    "stem": "You are responding to a 68-year-old female who is found unresponsive and apneic. She has a tracheostomy tube in place. What is the most appropriate method for providing ventilation?",
+    "explanation": "Correct answer: Attach a bag-valve mask directly to the tracheostomy tube and deliver ventilation. The tracheostomy tube 's inner cannula has a 15mm adapter designed for direct attachment to a bag-valve mask (BVM), allowing ventilation to be delivered directly into the trachea and lungs without relying on the upper airway. This approach creates a secure seal, minimizes air leak, and is the most effective primary method when a tracheostomy tube is in place. The AHA BLS 2025 guidelines note that for stoma or tracheostomy patients, a mask may first be positioned over the stoma , with direct connection to the tube as the next step if the chest does not rise. However, when a tube with a 15mm adapter is present, direct BVM attachment is the preferred technique. Ventilating through the mouth and nose is considered only when direct ventilation through the tracheostomy tube fails, such as when a mucus plug obstructs the tube, and only in patients whose upper airway remains connected to the lower airway. When a functional tracheostomy tube is in place, it should always be used as the primary route for ventilation. A pediatric mask positioned over the stoma is the appropriate technique when a patient has a stoma but no tracheostomy tube in place. The smaller mask creates a better seal over the stoma opening in that situation. When a tracheostomy tube is present, direct attachment of the BVM to the tube is more effective and eliminates the air leak that can occur with a mask seal. A head-tilt, chin-lift maneuver is used to open the upper airway in patients without an artificial airway. When ventilating through a tracheostomy tube , the upper airway is bypassed entirely, making this maneuver unnecessary and potentially delaying effective ventilation.",
+    "reference": "Emergency Care, 14th Edition (ISBN 978-0136681168) . Pg 259, 262. Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 460-461. BLS Provider Manual, 2025 (ISBN 978-1684723102), Pg 30.",
+    "keywords": [
+      "15mm adapter",
+      "bag-valve mask",
+      "head-tilt",
+      "inner cannula",
+      "mucus plug",
+      "pediatric mask",
+      "stoma",
+      "tracheostomy tube"
+    ],
+    "choices": [
+      {
+        "text": "Perform a head-tilt, chin-lift maneuver and ventilate through the tube with a bag-valve mask.",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "Attach a bag-valve mask directly to the tracheostomy tube and deliver ventilation.",
+        "correct": true,
+        "selected": false
+      },
+      {
+        "text": "Seal the tracheostomy tube and ventilate through the mouth and nose with a bag-valve mask.",
+        "correct": false,
+        "selected": false
+      },
+      {
+        "text": "Use a pediatric mask with a bag-valve mask positioned over the stoma.",
+        "correct": false,
+        "selected": false
+      }
+    ],
+    "matrix": null,
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "knowledge_gap",
+    "tags": [],
+    "notes": "",
+    "artifact": {
+      "front": "Ventilating an apneic patient with a tracheostomy tube — best method?",
+      "back": "Attach the BVM directly to the trach tube and ventilate (the tube IS the airway — no head-tilt/chin-lift needed). Don't seal the stoma to ventilate mouth/nose, and don't put a pediatric mask over the stoma."
+    },
+    "correct_summary": "Attach a bag-valve mask directly to the tracheostomy tube and deliver ventilation."
+  },
+  {
+    "id": "jVUrC5EASq",
+    "source_file": "Review _ Pocket Prep_1.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=jVUrC5EASq&quizId=qNEdnMGyBU&type=All",
+    "type": "mcr",
+    "category": "Obstetrics/Gynecology, Pediatrics, Special Populations",
+    "stem": "You are called to a private residence for a 24-year-old female patient who is 32 weeks pregnant . Upon arrival, you find the husband has assisted with the delivery. You observe empty alcohol bottles throughout the home, and the patient smells strongly of alcohol. Which findings would you most likely expect in this newborn? Select the three answer options which are correct.",
+    "explanation": "The baby in this scenario was delivered at 32 weeks, which is well below the 37-week threshold for term gestation . Maternal alcohol use is a recognized contributor to premature labor , and an infant born this early will require close monitoring for all complications associated with prematurity. Alcohol interferes with placental function and nutrient delivery to the fetus, leading to intrauterine growth restriction . As a result, newborns exposed to alcohol in utero are frequently underweight for their gestational age , which compounds the risks associated with prematurity. Alcohol crosses the placenta rapidly, and a newborn delivered when the mother is acutely intoxicated will have measurable alcohol in their bloodstream. This produces central nervous system and respiratory depression in the newborn, similar to its effects on the mother, requiring the EMT to be prepared to support ventilation and oxygenation immediately after delivery. A high-pitched cry and hyper-irritability are associated with neonatal opioid withdrawal syndrome , not with acute alcohol exposure at delivery. A newborn with alcohol in their system is more likely to be depressed and have reduced respiratory effort than to display signs of agitation or irritability. Neonatal jaundice is common in premature newborns but is not an immediate finding associated with substance exposure at delivery. Jaundice typically develops over the first 24 to 72 hours after birth and is managed at the hospital, not identified by the EMT at the delivery scene. Infants exposed to alcohol in utero are more likely to have a smaller-than-normal head circumference due to restricted brain growth, not a larger-than-normal head. A larger head circumference suggests conditions such as hydrocephalus , which is not associated with prenatal alcohol exposure .",
+    "reference": "Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 1265.",
+    "keywords": [
+      "32 weeks pregnant",
+      "37-week threshold for term gestation",
+      "Maternal alcohol use",
+      "Neonatal jaundice",
+      "acute alcohol exposure",
+      "central nervous system",
+      "gestational age",
+      "head circumference",
+      "high-pitched cry",
+      "hydrocephalus",
+      "hyper-irritability",
+      "in utero",
+      "intrauterine growth restriction",
+      "neonatal opioid withdrawal syndrome",
+      "placental function",
+      "premature labor",
+      "prenatal alcohol exposure",
+      "support ventilation and oxygenation"
+    ],
+    "choices": [
+      {
+        "text": "Severe respiratory depression",
+        "correct": true,
+        "selected": true
+      },
+      {
+        "text": "Premature birth",
+        "correct": true,
+        "selected": false
+      },
+      {
+        "text": "High-pitched cry and hyper-irritability",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "Low birth weight",
+        "correct": true,
+        "selected": false
+      },
+      {
+        "text": "Neonatal jaundice within the first 24 hours of birth",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "Larger-than-normal head circumference",
+        "correct": false,
+        "selected": true
+      }
+    ],
+    "matrix": null,
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "knowledge_gap",
+    "tags": [
+      "over-selection"
+    ],
+    "notes": "Over-selected (4 of 3). On 'select the N' items, count your selections before submitting.",
+    "artifact": {
+      "front": "Newborn of a mother with heavy alcohol use — expected findings?",
+      "back": "Severe respiratory depression, premature birth, low birth weight. (FAS → *small* head, not large; high-pitched cry / early jaundice aren't the classic alcohol picture.)"
+    },
+    "correct_summary": "Severe respiratory depression; Premature birth; Low birth weight"
+  },
+  {
+    "id": "D2zviyFfJ3",
+    "source_file": "Review _ Pocket Prep_2.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=D2zviyFfJ3&quizId=qNEdnMGyBU&type=All",
+    "type": "mcr",
+    "category": "Operations",
+    "stem": "To receive protection under the Good Samaritan law when providing emergency care , four conditions must be met. Which of the following are among those conditions? Select the three answer options which are correct.",
+    "explanation": "Acting in good faith means providing care with a sincere intention to help the patient, using your best judgment under the circumstances. Good faith is a foundational element of the law and reflects the spirit of voluntary emergency assistance. Rendering care without expecting compensation distinguishes voluntary emergency assistance from professional duty . Providers who are paid or contracted to respond are generally not covered under Good Samaritan statutes in the same way. Acting within the scope of your training means limiting care to what your certification level authorizes. Performing skills outside your training removes the protections the law provides. Off-duty status is not one of the four conditions for Good Samaritan protection . Whether a provider is on or off duty does not independently determine coverage. The four conditions apply regardless of duty status. Acting under duress is not a recognized condition under the Good Samaritan law . The law does not treat being compelled to act as a qualifying factor for legal protection. Patient or family consent is not one of the four conditions. In emergencies where the patient cannot consent, implied consent permits a Good Samaritan provider to act. Consent is governed by a separate legal doctrine and is not part of the Good Samaritan framework.",
+    "reference": "Emergency Care, 14th Edition (ISBN 978-0136681168) . Pg 80, 92. Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 81-82.",
+    "keywords": [
+      "Good Samaritan law",
+      "Good Samaritan protection",
+      "Good faith",
+      "Off-duty status",
+      "certification level",
+      "emergency care",
+      "good faith",
+      "implied consent",
+      "professional duty",
+      "scope of your training"
+    ],
+    "choices": [
+      {
+        "text": "You rendered care without expecting compensation.",
+        "correct": true,
+        "selected": true
+      },
+      {
+        "text": "You were acting under duress when you provided care.",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "You acted within the scope of your training.",
+        "correct": true,
+        "selected": false
+      },
+      {
+        "text": "You acted in good faith when providing care.",
+        "correct": true,
+        "selected": true
+      },
+      {
+        "text": "The patient or a family member consented to the care you provided.",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "You were acting in an off-duty capacity at the time of the incident.",
+        "correct": false,
+        "selected": true
+      }
+    ],
+    "matrix": null,
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "knowledge_gap",
+    "tags": [
+      "over-selection"
+    ],
+    "notes": "Over-selected (5 of 3). On 'select the N' items, count your selections before submitting.",
+    "artifact": {
+      "front": "Conditions required for Good Samaritan protection?",
+      "back": "Acted in good faith, within your scope/training, without expecting compensation (and not grossly negligent). Duress, off-duty status, and prior consent are not requirements."
+    },
+    "correct_summary": "You rendered care without expecting compensation.; You acted within the scope of your training.; You acted in good faith when providing care."
+  },
+  {
+    "id": "r0XZQDwtum",
+    "source_file": "Review _ Pocket Prep_3.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=r0XZQDwtum&quizId=qNEdnMGyBU&type=All",
+    "type": "mc",
+    "category": "Airway, Respiration & Ventilation",
+    "stem": "Your adult patient is apneic but has a palpable pulse . Your partner attaches a bag-valve mask (BVM) to portable oxygen and prepares to ventilate . Based on current AHA BLS guidelines , what is the correct ventilation rate for this patient?",
+    "explanation": "Correct answer: One breath every six seconds In 2025, the AHA recommended that when providing ventilation for an adult with respiratory arrest , it is reasonable to give 1 ventilation every 6 seconds (10 breaths/min) with each breath producing a visible chest rise . For pediatrics, it is recommended to give 1 ventilation every 2 to 3 seconds. This rate delivers adequate tidal volume while avoiding hyperventilation , which reduces venous return and cardiac output . One breath every five to six seconds was the adult rescue breathing rate recommended in the 2020 AHA BLS guidelines . The 2025 update standardized the adult rate to one breath every six seconds across all adult patients in respiratory arrest , eliminating the previous range. The pediatric rescue breathing rate in the 2020 AHA BLS guidelines was one breath every 3 to 5 seconds. This rate is faster than the adult rate because children have a higher baseline respiratory rate and decompensate more rapidly from respiratory failure . Applying this rate to an adult patient would result in overventilation and should not be used. The 2025 AHA BLS guideline rate for pediatric patients with respiratory arrest is 1 breath every 2–3 seconds. This updated rate is faster than the previous pediatric standard of three to five seconds, reflecting the higher metabolic oxygen demand in infants and children. It is not appropriate for adult patients.",
+    "reference": "Emergency Care, 14th Edition (ISBN 978-0136681168) . Pg 261-263. Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 451-452, 477. BLS Provider Manual, 2025 (ISBN 978-1684723102), Pg 73-74. The NREMT may reference the 2020 AHA Guidelines through the end of 2026, which may result in differences from the most current AHA algorithms in a testing environment.",
+    "keywords": [
+      "AHA BLS guidelines",
+      "apneic",
+      "cardiac output",
+      "hyperventilation",
+      "metabolic oxygen demand",
+      "overventilation",
+      "palpable pulse",
+      "pediatric rescue breathing rate",
+      "portable oxygen",
+      "rescue breathing",
+      "respiratory arrest",
+      "respiratory failure",
+      "tidal volume",
+      "venous return",
+      "ventilate",
+      "ventilation",
+      "visible chest rise"
+    ],
+    "choices": [
+      {
+        "text": "One breath every five to six seconds",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "One breath every six seconds",
+        "correct": true,
+        "selected": false
+      },
+      {
+        "text": "One breath every two to three seconds",
+        "correct": false,
+        "selected": false
+      },
+      {
+        "text": "One breath every three to five seconds",
+        "correct": false,
+        "selected": false
+      }
+    ],
+    "matrix": null,
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "knowledge_gap",
+    "tags": [],
+    "notes": "",
+    "artifact": {
+      "front": "Correct BVM ventilation rate for an apneic adult with a pulse (current AHA BLS)?",
+      "back": "One breath every 6 seconds (10/min). \"Every 5–6 seconds\" is the wrong value."
+    },
+    "correct_summary": "One breath every six seconds"
+  },
+  {
+    "id": "bPyPT5CnLI",
+    "source_file": "Review _ Pocket Prep_4.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=bPyPT5CnLI&quizId=qNEdnMGyBU&type=All",
+    "type": "matrix",
+    "category": "Primary Assessment",
+    "stem": "For each of the following findings, indicate whether it is more consistent with pulmonary embolism (PE) or anaphylaxis. Select one answer per row.",
+    "explanation": "Clear bilateral lung sounds with significant hypoxia: PE. A pulmonary embolism obstructs blood flow through the pulmonary vasculature rather than the airways, creating a mismatch between ventilation and perfusion. Air moves through the airways normally, producing clear lung sounds, but ventilated portions of the lung are not receiving blood flow for gas exchange. This produces severe hypoxia that appears disproportionate to the lung exam and is characteristic of PE. In anaphylaxis, the hypoxia is driven by bronchospasm and airway edema , which produce abnormal lung sounds. Diffuse wheezing and bronchospasm : Anaphylaxis. A severe allergic reaction triggers the widespread release of inflammatory mediators, which cause bronchospasm and airway edema throughout the respiratory tree. The result is the diffuse wheezing characteristic of anaphylaxis as seen in this patient's scenario; its absence supports PE over anaphylaxis as the diagnosis. Sharp chest pain that worsens with inhalation: PE. When a pulmonary embolism causes infarction of lung tissue, the adjacent pleura becomes inflamed and irritated. Because the pleura is sensitive to movement, pain intensifies with each breath, a defining feature of pleuritic chest pain . Anaphylaxis does not cause pleural irritation and is not associated with this pattern of chest pain. Urticaria and angioedema : Anaphylaxis. Hives and tissue swelling are direct consequences of the systemic allergic response, caused by histamine-driven increases in vascular permeability . These cutaneous findings are hallmarks of anaphylaxis and are not produced by pulmonary embolism. Their absence in this patient's presentation further supports PE over an allergic etiology. Sudden-onset dyspnea following prolonged bed rest: PE. Extended immobility reduces venous return from the lower extremities and promotes clot formation in the deep veins. When a thrombus dislodges and travels to the pulmonary circulation, it causes acute obstruction and the abrupt onset of dyspnea. This patient's recent surgery and bed rest represent a classic high-risk scenario for deep vein thrombosis and subsequent PE.",
+    "reference": "Emergency Care, 14th Edition (ISBN 978-0136681168) . Pg 543, 655, 1348. Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 820-821, 823.",
+    "keywords": [
+      "airway edema",
+      "angioedema",
+      "bronchospasm",
+      "deep vein thrombosis",
+      "infarction",
+      "pleuritic chest pain",
+      "vascular permeability"
+    ],
+    "choices": [],
+    "matrix": {
+      "columns": [
+        "Anaphylaxis",
+        "Pulmonary Embolism (PE)"
+      ],
+      "rows": [
+        {
+          "label": "Clear bilateral lung sounds with significant hypoxia",
+          "selected": "Anaphylaxis",
+          "got_correct": false,
+          "correct": "Pulmonary Embolism (PE)"
+        },
+        {
+          "label": "Diffuse wheezing and bronchospasm",
+          "selected": "Anaphylaxis",
+          "got_correct": true,
+          "correct": "Anaphylaxis"
+        },
+        {
+          "label": "Sharp chest pain that worsens with inhalation",
+          "selected": "Pulmonary Embolism (PE)",
+          "got_correct": true,
+          "correct": "Pulmonary Embolism (PE)"
+        },
+        {
+          "label": "Urticaria and angioedema",
+          "selected": "Pulmonary Embolism (PE)",
+          "got_correct": false,
+          "correct": "Anaphylaxis"
+        },
+        {
+          "label": "Sudden-onset dyspnea following prolonged bed rest",
+          "selected": "Pulmonary Embolism (PE)",
+          "got_correct": true,
+          "correct": "Pulmonary Embolism (PE)"
+        }
+      ]
+    },
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "knowledge_gap",
+    "tags": [],
+    "notes": "",
+    "artifact": {
+      "front": "\"Clear bilateral lung sounds with significant hypoxia\" — PE or anaphylaxis? And \"urticaria/angioedema\"?",
+      "back": "Clear lungs + hypoxia = PE; urticaria/angioedema = anaphylaxis. (Anaphylaxis → wheezing/bronchospasm; PE → pleuritic pain, sudden dyspnea, risk after immobility.)"
+    },
+    "correct_summary": "Clear bilateral lung sounds with significant hypoxia -> Pulmonary Embolism (PE); Diffuse wheezing and bronchospasm -> Anaphylaxis; Sharp chest pain that worsens with inhalation -> Pulmonary Embolism (PE); Urticaria and angioedema -> Anaphylaxis; Sudden-onset dyspnea following prolonged bed rest -> Pulmonary Embolism (PE)"
+  },
+  {
+    "id": "J8bFUDkiGV",
+    "source_file": "Review _ Pocket Prep_5.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=J8bFUDkiGV&quizId=qNEdnMGyBU&type=All",
+    "type": "mc",
+    "category": "Airway, Respiration & Ventilation",
+    "stem": "You are treating a 16-year-old female patient who had a seizure while sitting in her classroom. Her teacher placed her on the floor, and she is uninjured. The patient is unconscious with a clear airway and normal breathing . In which position would you place the patient to maintain a patent airway ?",
+    "explanation": "Correct answer: The recovery position The recovery position, lying on the side, is the appropriate choice for an unconscious , uninjured patient who is breathing adequately. Placing the patient on their side allows secretions, vomit, and other fluids to drain from the mouth rather than pool in the airway, significantly reducing the risk of aspiration . This is especially important in the postictal phase following a seizure , when the patient may have increased secretions and reduced protective airway reflexes . The supine position places an unconscious patient at significantly increased risk for airway obstruction and aspiration . Without conscious muscle tone to maintain the airway, the tongue can fall back and block the oropharynx , and any vomit produced cannot drain away from the airway. For an unconscious patient who is breathing, supine positioning is inappropriate. The Trendelenburg position , with the head down and feet elevated, is used for circulatory support in certain presentations but is not appropriate for managing the airway of an unconscious patient. Tilting the head downward increases intracranial pressure and worsens the risk of aspiration by directing secretions toward the airway rather than away from it. This position should not be used when the primary concern is airway patency . The semi-Fowler's position , lying at a 45-degree angle, is used for conscious patients in respiratory distress or congestive heart failure who can maintain the position on their own. An unconscious patient cannot maintain a semi-inclined posture and cannot protect their airway in this position. This choice is appropriate only for patients who are awake and able to participate in maintaining their own positioning.",
+    "reference": "Emergency Care, 14th Edition (ISBN 978-0136681168) . Pg 75. Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 436.",
+    "keywords": [
+      "Trendelenburg position",
+      "airway obstruction",
+      "airway patency",
+      "aspiration",
+      "clear airway",
+      "congestive heart failure",
+      "intracranial pressure",
+      "normal breathing",
+      "oropharynx",
+      "patent airway",
+      "postictal phase",
+      "protective airway reflexes",
+      "respiratory distress",
+      "seizure",
+      "semi-Fowler's position",
+      "supine position",
+      "unconscious"
+    ],
+    "choices": [
+      {
+        "text": "The Trendelenburg position",
+        "correct": false,
+        "selected": false
+      },
+      {
+        "text": "The supine position",
+        "correct": false,
+        "selected": false
+      },
+      {
+        "text": "The recovery position",
+        "correct": true,
+        "selected": false
+      },
+      {
+        "text": "The semi-Fowler's position",
+        "correct": false,
+        "selected": true
+      }
+    ],
+    "matrix": null,
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "knowledge_gap",
+    "tags": [],
+    "notes": "",
+    "artifact": {
+      "front": "Position for an unconscious post-seizure patient with a clear airway & normal breathing?",
+      "back": "Recovery position (lateral recumbent) — keeps the airway patent and lets secretions drain. Not supine, semi-Fowler's, or Trendelenburg."
+    },
+    "correct_summary": "The recovery position"
+  },
+  {
+    "id": "AwrQn6JGf4",
+    "source_file": "Review _ Pocket Prep_7.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=AwrQn6JGf4&quizId=qNEdnMGyBU&type=All",
+    "type": "build_list",
+    "category": "Obstetrics/Gynecology, Pediatrics, Special Populations",
+    "stem": "You are transporting a 26-year-old woman who is 38 weeks pregnant with contractions two minutes apart. En route, the patient screams that the baby is coming. You look under the sheet and observe the infant's buttocks presenting first. Place the following steps for managing this breech presentation in the correct order of priority.",
+    "explanation": "Correct answer order: Upgrade to lights and sirens, notify medical control , and request ALS intercept if available: The patient is already being transported, so the first priority upon recognizing a breech presentation is to expedite transport and allocate additional resources to the patient. Notifying medical control alerts the receiving hospital and allows a physician to guide management of this high-risk delivery. Requesting an ALS intercept , if available, provides access to advanced interventions that may be needed for the mother or infant. Reaching the hospital before delivery occurs remains the goal; complication rates in breech births are significantly higher than in normal deliveries. Administer high-flow oxygen to the mother: Once transport is underway, provide high-flow oxygen to maximize available oxygen for both the mother and the infant. The physiological stress of an abnormal delivery and the risk of cord compression during a breech birth increase the demand for supplemental oxygenation. Position the mother with her head down and pelvis elevated : Placing the mother in a head-down position with the pelvis elevated helps reduce pressure on the umbilical cord and creates better conditions for managing the delivery en route. This positioning is established before delivery progresses further. Support the infant's body as it delivers, allowing the legs to dangle freely, and do not apply traction to the presenting part : Once delivery begins, the EMT must never pull on the infant's body. Applying traction poses a risk of severe injury to the spine and neck. The buttocks and legs should be allowed to deliver spontaneously, with the EMT supporting the body and allowing the legs to dangle on either side of the arm. The infant's body should be kept elevated off the umbilical cord during this process. If head delivery is delayed, insert two gloved fingers alongside the infant's face to keep the vaginal wall from compressing the airway : The head is the last structure to deliver and presents the greatest danger in a breech birth. If it does not deliver immediately, two gloved fingers are inserted alongside the infant's cheeks, not blocking the mouth, to prevent the vaginal wall from compressing the airway while the head completes its descent. This technique is reserved exclusively for breech airway protection and cord prolapse situations.",
+    "reference": "Emergency Care, 14th Edition (ISBN 978-0136681168) . Pg 1081. Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 1287-1288, 1294.",
+    "keywords": [
+      "ALS intercept",
+      "airway",
+      "airway protection",
+      "breech presentation",
+      "cord compression",
+      "cord prolapse",
+      "gloved fingers",
+      "head-down position",
+      "high-flow oxygen",
+      "medical control",
+      "pelvis elevated",
+      "presenting part",
+      "traction",
+      "umbilical cord",
+      "vaginal wall"
+    ],
+    "choices": [],
+    "matrix": null,
+    "mpmc": null,
+    "build_list": {
+      "items": [
+        {
+          "text": "Administer high-flow oxygen to the mother",
+          "your_position": 1,
+          "correct_position": 2
+        },
+        {
+          "text": "Position the mother with her head down and pelvis elevated",
+          "your_position": 2,
+          "correct_position": 3
+        },
+        {
+          "text": "Upgrade to lights and sirens, notify medical control, and request ALS intercept if available",
+          "your_position": 3,
+          "correct_position": 1
+        },
+        {
+          "text": "If head delivery is delayed, insert two gloved fingers alongside the infant's face to keep the vaginal wall from compressing the airway.",
+          "your_position": 4,
+          "correct_position": 5
+        },
+        {
+          "text": "Support the infant's body as it delivers, allowing the legs to dangle freely, and do not apply traction to the presenting part.",
+          "your_position": 5,
+          "correct_position": 4
+        }
+      ],
+      "correct_sequence": [
+        "Upgrade to lights and sirens, notify medical control, and request ALS intercept if available",
+        "Administer high-flow oxygen to the mother",
+        "Position the mother with her head down and pelvis elevated",
+        "Support the infant's body as it delivers, allowing the legs to dangle freely, and do not apply traction to the presenting part.",
+        "If head delivery is delayed, insert two gloved fingers alongside the infant's face to keep the vaginal wall from compressing the airway."
+      ]
+    },
+    "status": "triaged",
+    "label": "logic_priority",
+    "tags": [],
+    "notes": "",
+    "artifact": {
+      "situation": "Imminent breech (buttocks-first) delivery in the field.",
+      "principle": "Breech delivery — call for help/ALS FIRST, then support; never pull on the baby.",
+      "why": "Correct order: (1) upgrade transport / notify medical control / request ALS, (2) high-flow O2 to mother, (3) head-down + pelvis elevated, (4) support the body, legs dangle, no traction, (5) if head delayed, two gloved fingers to protect the airway. Calling early mobilizes resources for a high-risk delivery."
+    },
+    "correct_summary": "Upgrade to lights and sirens, notify medical control, and request ALS intercept if available -> Administer high-flow oxygen to the mother -> Position the mother with her head down and pelvis elevated -> Support the infant's body as it delivers, allowing the legs to dangle freely, and do not apply traction to the presenting part. -> If head delivery is delayed, insert two gloved fingers alongside the infant's face to keep the vaginal wall from compressing the airway."
+  },
+  {
+    "id": "ldOW0AADwx",
+    "source_file": "Review _ Pocket Prep_8.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=ldOW0AADwx&quizId=qNEdnMGyBU&type=All",
+    "type": "mcr",
+    "category": "Primary Assessment",
+    "stem": "A 74-year-old female with a history of chronic obstructive pulmonary disease (COPD) is complaining of difficulty breathing. Which of the following are early signs of hypoxia ? Select the two answer options which are correct.",
+    "explanation": "Tachycardia is an early compensatory response to hypoxia as the heart attempts to maintain oxygen delivery by increasing cardiac output. This increase in heart rate is part of the sympathetic nervous system's fight-or-flight response and is among the first measurable physiological changes as oxygen levels decline. Anxiety, restlessness, and irritability are early neurological signs of hypoxia , occurring when mild cerebral oxygen deficiency begins to affect brain function. The brain is highly sensitive to changes in oxygen levels, and even modest decreases in oxygen delivery can produce agitation and apprehension before more severe neurological compromise develops. Altered mental status is a late sign of hypoxia , indicating that oxygen deprivation has progressed to the point of significant brain dysfunction. By the time a patient develops confusion, disorientation, or decreased responsiveness from hypoxia , the oxygen deficit is severe, and the situation is an immediate emergency requiring aggressive intervention. A weak, thready pulse reflects late hypoxia with cardiovascular compromise. As prolonged oxygen deprivation weakens myocardial function and triggers vasodilation, the pulse becomes difficult to palpate and progressively weaker. This finding indicates that compensatory mechanisms are failing, and the patient is deteriorating rapidly. Cyanosis , the bluish discoloration of the skin, lips, and nail beds, is also a late sign of hypoxia . Visible cyanosis requires a significant level of deoxygenated hemoglobin in the bloodstream and does not appear until oxygen saturation has fallen substantially below normal. Waiting for cyanosis to develop before recognizing hypoxia represents a dangerous delay. In this patient with COPD, supplemental oxygen should be administered immediately; titrating oxygen to maintain an SpO2 of 88 to 92 percent is appropriate in known COPD patients to balance oxygenation with the risk of suppressing the hypoxic respiratory drive .",
+    "reference": "Emergency Care, 14th Edition (ISBN 978-0136681168) . Pg 250, 524, 1343. Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 411, 656, 682.",
+    "keywords": [
+      "Altered mental status",
+      "Cyanosis",
+      "SpO2",
+      "Tachycardia",
+      "cyanosis",
+      "hypoxia",
+      "hypoxic respiratory drive"
+    ],
+    "choices": [
+      {
+        "text": "Anxiety",
+        "correct": true,
+        "selected": true
+      },
+      {
+        "text": "Cyanosis",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "Altered mental status",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "Tachycardia",
+        "correct": true,
+        "selected": false
+      },
+      {
+        "text": "Weak, thready pulse",
+        "correct": false,
+        "selected": true
+      }
+    ],
+    "matrix": null,
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "knowledge_gap",
+    "tags": [
+      "over-selection"
+    ],
+    "notes": "Over-selected (4 of 2). On 'select the N' items, count your selections before submitting.",
+    "artifact": {
+      "front": "Two EARLY signs of hypoxia?",
+      "back": "Anxiety/restlessness and tachycardia. Cyanosis, altered mental status, and a weak/thready pulse are LATE signs."
+    },
+    "correct_summary": "Anxiety; Tachycardia"
+  },
+  {
+    "id": "cTQWd0tGT8",
+    "source_file": "Review _ Pocket Prep_9.mhtml",
+    "url": "https://study.pocketprep.com/question-review?questionSerial=cTQWd0tGT8&quizId=qNEdnMGyBU&type=All",
+    "type": "mc",
+    "category": "Cardiology & Resuscitation",
+    "stem": "You respond to a 58-year-old male in cardiac arrest . Your partner performs high-quality CPR while you attach the AED . The AED analyzes and announces \" No shock advised .\" Your partner suspects the patient has pulseless electrical activity (PEA). Which of the following best describes PEA?",
+    "explanation": "Correct answer: The patient is in cardiac arrest with organized electrical activity in the heart but no mechanical cardiac output. PEA is a form of cardiac arrest in which the heart continues to generate organized electrical impulses, but the heart muscle fails to contract effectively enough to produce a pulse. Because the electrical activity is present and organized, the AED interprets it as a non-shockable rhythm . Defibrillation is designed to interrupt disorganized electrical chaos (such as ventricular fibrillation ), not to correct a mechanical failure. When PEA is suspected, the EMT's role is to continue high-quality CPR while identifying and addressing reversible causes such as hypoxia , hypovolemia , tension pneumothorax , and pulmonary embolism . The absence of all electrical activity in the heart is described as asystole , a separate non-shockable rhythm also known as flatline . In asystole , the cardiac monitor would show no electrical complexes, a distinctly different finding from PEA, where organized complexes remain visible despite the absence of a pulse. PEA is defined by the complete absence of a palpable pulse . This is what makes it a cardiac arrest requiring CPR. A patient with any detectable pulse, no matter how faint, is not in PEA. Confusing PEA with severe bradycardia or hemodynamic compromise with a weak pulse is a common error; the critical distinction is that in PEA, cardiac arrest is confirmed, and there is no pulse at all. A flatline rhythm is described as asystole , not PEA. While both are non-shockable and both result in cardiac arrest , they are distinct conditions. In PEA, the cardiac monitor shows organized electrical activity; in asystole , the monitor shows a flat line representing the complete absence of electrical depolarization .",
+    "reference": "Emergency Care, 14th Edition (ISBN 978-0136681168) . Pg 584. Emergency Care & Transportation of the Sick and Injured, 13th Edition (ISBN 978-1284325133) . Pg 576.",
+    "keywords": [
+      "AED",
+      "Defibrillation",
+      "No shock advised",
+      "asystole",
+      "cardiac arrest",
+      "cardiac monitor",
+      "electrical depolarization",
+      "flatline",
+      "hemodynamic compromise",
+      "high-quality CPR",
+      "hypovolemia",
+      "hypoxia",
+      "non-shockable rhythm",
+      "palpable pulse",
+      "pulmonary embolism",
+      "reversible causes",
+      "severe bradycardia",
+      "tension pneumothorax",
+      "ventricular fibrillation"
+    ],
+    "choices": [
+      {
+        "text": "The patient is in cardiac arrest, and there is no electrical activity remaining in the heart.",
+        "correct": false,
+        "selected": true
+      },
+      {
+        "text": "The patient has an organized electrical rhythm with a faint, barely palpable pulse.",
+        "correct": false,
+        "selected": false
+      },
+      {
+        "text": "The patient is in cardiac arrest, and the rhythm is flatline.",
+        "correct": false,
+        "selected": false
+      },
+      {
+        "text": "The patient is in cardiac arrest with organized electrical activity in the heart but no mechanical cardiac output.",
+        "correct": true,
+        "selected": false
+      }
+    ],
+    "matrix": null,
+    "mpmc": null,
+    "build_list": null,
+    "status": "triaged",
+    "label": "knowledge_gap",
+    "tags": [],
+    "notes": "",
+    "artifact": {
+      "front": "What best describes PEA (pulseless electrical activity)?",
+      "back": "Cardiac arrest *with* organized electrical activity but *no* mechanical output/pulse. (Asystole = no electrical activity / flatline.)"
+    },
+    "correct_summary": "The patient is in cardiac arrest with organized electrical activity in the heart but no mechanical cardiac output."
+  }
+]
